@@ -4,6 +4,10 @@ Qué brokers, bancos y exchanges de crypto dejan que un agente de IA (ChatGPT, C
 
 [English](README.md) · Web: https://agentbrokerindex.com/es/ · Licencia: [CC BY 4.0](LICENSE)
 
+## Servidor MCP
+Servidor MCP de solo lectura (buscar, comparar y consultar entidades): alojado en https://mcp.agentbrokerindex.com/mcp, código en [`mcp-server/`](mcp-server/). Listado en [Glama](https://glama.ai/mcp/connectors/com.agentbrokerindex/agentbroker-index).
+
+
 | | |
 |---|---|
 | Proveedores | 68 (45 con producto oficial para agentes de IA) |

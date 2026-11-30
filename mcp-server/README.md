@@ -23,3 +23,9 @@ It's a plain Cloudflare Worker with no dependencies:
     node test/smoke.mjs http://localhost:8787       # 13 protocol and compliance checks
 
 The code is MIT-licensed ([LICENSE](LICENSE)). The data is CC BY 4.0 (see the repo root).
+
+## Directory listing
+
+The hosted server is listed on Glama: [AgentBroker Index](https://glama.ai/mcp/connectors/com.agentbrokerindex/agentbroker-index).
+
+[![AgentBroker Index MCP on Glama](https://glama.ai/mcp/connectors/com.agentbrokerindex/agentbroker-index/badges/score.svg)](https://glama.ai/mcp/connectors/com.agentbrokerindex/agentbroker-index)

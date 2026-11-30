@@ -4,6 +4,10 @@ Which brokers, banks and crypto exchanges let an AI agent (ChatGPT, Claude, Grok
 
 [Español](README.es.md) · Website: https://agentbrokerindex.com/ · Licence: [CC BY 4.0](LICENSE)
 
+## MCP server
+Read-only MCP server (search, compare and inspect providers): hosted at https://mcp.agentbrokerindex.com/mcp, source in [`mcp-server/`](mcp-server/). Listed on [Glama](https://glama.ai/mcp/connectors/com.agentbrokerindex/agentbroker-index).
+
+
 | | |
 |---|---|
 | Providers | 68 (45 with an official AI-agent product) |
