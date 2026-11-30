@@ -2,17 +2,21 @@
 
 Dated changes to the providers tracked. Each entry is backed by the source linked in `data/changelog.json`.
 
-## Dataset 2026-11-23
+## Dataset 2026-11-30
 - 68 providers. Licence and authorisation checks dated 2026-10-20. ESMA MiCA register: 401 CASPs.
-- Asset types: `assets` (14 asset keys, agent = trade/read/no/unknown, platform, source, notes), `fractional`, `fractional_meta`, `assets_checked`; CSV columns `assets_trade`, `assets_read`, `assets_no`, `fractional`, `assets_checked`, `asset_<key>`. 42 of 44 official providers have sourced cells; 418 cells unconfirmed.
+- Asset types: `assets` (14 asset keys, agent = trade/read/no/unknown, platform, source, notes), `fractional`, `fractional_meta`, `assets_checked`; CSV columns `assets_trade`, `assets_read`, `assets_no`, `fractional`, `assets_checked`, `asset_<key>`. 42 of 45 official providers have sourced cells; 430 cells unconfirmed.
 - Argentina + Mexico pilot: `availability.ar` / `availability.mx` and `licence.latam` (CNV / CNBV registration); CSV columns `availability_ar`, `availability_mx`, `ar_*`, `mx_*`, `latam_checked`.
 - Added `date_modified` (content-change date), `cfd_only` and `license` fields. The data is now licensed CC BY 4.0.
 
 ## Provider events (newest first)
+- 2026-11-30: Scalable Capital now appears in Grok's connector directory, so Grok connects without pasting the server address. Scalable also lists Mistral, Perplexity, Cursor, Google Antigravity and Grok Bot as supported agents, and says you approve orders in the Scalable app. ([source](https://de.scalable.capital/en/agentic-investing))
+- 2026-11-30: Bitpanda adds a second way to connect: sign in with your Bitpanda account from inside ChatGPT, Claude or Eustella, with no API key. That route is read-only; to trade, the agent still needs an API key with trading permissions. ([source](https://docs.bitpanda.com/mcp-server-371916m0))
+- 2026-11-30: Coinbase adds spend limits for agents, enforced on its servers: a maximum per order and per rolling 24 hours, in USD, set at coinbase.com/settings/agents. Orders over a limit are refused, a limit of 0 pauses all agent orders, and cancels are never blocked. ([source](https://docs.cdp.coinbase.com/coinbase-for-agents/overview))
 - 2026-11-23: Coinbase now offers two ways in from ChatGPT: an official Coinbase plugin (US users only) that shows a confirmation card before each order, and a custom MCP connection for automated trading without approving each order. Supertake joins the supported agents. ([source](https://docs.cdp.coinbase.com/coinbase-for-agents/overview))
 - 2026-11-23: Capital.com's Spain page now says CFDs are not available to new clients residing in Spain; it offers them stocks and ETFs instead. Its official MCP covers CFDs. ([source](https://capital.com/espana))
 - 2026-11-16: Interactive Brokers now lists IB Ireland, the entity that serves Spain, among those where Autonomous Trading is planned (with IB LLC, Australia and Singapore) and says it is not available to IB (U.K.) clients. It is not live in Spain yet: the agent still only drafts instructions there. ([source](https://www.interactivebrokers.com/en/trading/ai-integrations.php))
 - 2026-11-16: eToro adds an official Perplexity connector: Perplexity joins Claude, ChatGPT, Grok and Grok Bot as an assistant you can connect to your eToro account. ([source](https://builders.etoro.com/))
+- 2026-11-12: Charles Schwab announces its own MCP server, in pilot for a select group of clients using Claude. Once authorised, the AI can read account data and research, create alerts and, on thinkorswim-enabled accounts, prepare, place and manage trades with the client in the loop. ([source](https://pressroom.aboutschwab.com/news-details/2026/Schwab-Announces-Platform-Enhancements-Including-MCP-Server-to-Connect-Clients-AI-Platforms-With-Their-Schwab-Accounts/default.aspx))
 - 2026-11-09: MyInvestor's MCP now works with Gemini too: add it in gemini.google.com under Settings > Connected apps > Add custom app (the free plan allows one custom connector). Still read-only: the public catalogue, not your account. ([source](https://mcp.myinvestor.es/es))
 - 2026-11-09: Bitget moves Agent Hub to a hosted MCP (https://agent.bitget.com/mcp): you sign in in the browser with no API key, the agent trades in a separate Agentic account and every order waits for your OK. The local MCP and CLI are being phased out. ([source](https://www.bitget.com/docs/uta/agent-hub))
 - 2026-11-09: Gate's MCP adds CFD and stock operations to its OAuth endpoint (/mcp/exchange), and Claude Desktop can now connect to it as a remote connector without a local proxy. ([source](https://github.com/gate/gate-mcp))
@@ -52,6 +56,7 @@ Dated changes to the providers tracked. Each entry is backed by the source linke
 - 2026-08-06: MetaMask Agent Wallet launches (self-custodial, Guard Mode). ([source](https://metamask.io/news/introducing-metamask-agent-wallet))
 - 2026-08: Webull adds native ChatGPT, Claude and Grok connectors. ([source](https://www.stockbrokers.com/guides/ai-agent-brokers))
 - 2026-07-28: Interactive Brokers opens its AI integration to any MCP tool (drafts only). ([source](https://www.interactivebrokers.com/en/general/about/mediaRelations/7-28-26.php))
+- 2026-07-16: Bitpanda Fusion launches its API and MCP for automated trading: Claude, Cursor or any MCP client can place orders on a Fusion account. ([source](https://blog.bitpanda.com/en/automated-trading-now-live-fusion-build-it-once-run-it-always))
 - 2026-06-26: Revolut X connects to Claude, Gemini, OpenClaw, Cursor and Codex. ([source](https://www.revolut.com/blog/post/revolut-x-connects-with-your-ai-assistant-uk/))
 - 2026-06-08: Capital.com releases an official open-source MCP server (CFD provider; trades need preview and confirmation). ([source](https://capital.com/en-ae/press/we-enable-mcp-server-plugin-giving-traders-real-time-account-access-from-within-their-ai-research-environments))
 - 2026-06: Coinbase launches Coinbase for Agents. ([source](https://techcrunch.com/2026/08/20/binance-now-lets-ai-agents-trade-but-keeping-them-in-check-is-largely-up-to-users/))
