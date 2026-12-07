@@ -2,13 +2,18 @@
 
 Dated changes to the providers tracked. Each entry is backed by the source linked in `data/changelog.json`.
 
-## Dataset 2026-11-30
+## Dataset 2026-12-07
 - 68 providers. Licence and authorisation checks dated 2026-10-20. ESMA MiCA register: 401 CASPs.
 - Asset types: `assets` (14 asset keys, agent = trade/read/no/unknown, platform, source, notes), `fractional`, `fractional_meta`, `assets_checked`; CSV columns `assets_trade`, `assets_read`, `assets_no`, `fractional`, `assets_checked`, `asset_<key>`. 42 of 45 official providers have sourced cells; 430 cells unconfirmed.
 - Argentina + Mexico pilot: `availability.ar` / `availability.mx` and `licence.latam` (CNV / CNBV registration); CSV columns `availability_ar`, `availability_mx`, `ar_*`, `mx_*`, `latam_checked`.
 - Added `date_modified` (content-change date), `cfd_only` and `license` fields. The data is now licensed CC BY 4.0.
 
 ## Provider events (newest first)
+- 2026-12-07: eToro changes how Claude and ChatGPT connect: both now use a custom connector with the URL https://mcp.public-api.etoro.com (ChatGPT on desktop only, with Developer mode on). Grok and Perplexity still list eToro in their connector directories. ([source](https://mcp.etoro.app/))
+- 2026-12-07: Kraken CLI adds kraken auth login: you approve access on Kraken's own page and it saves a restricted key that can't withdraw and expires within 90 days. Over MCP, an order, withdrawal or transfer that waits more than 5 minutes for your confirmation is refused. ([source](https://www.kraken.com/kraken-cli))
+- 2026-12-07: IBKR adds a second way to qualify for Autonomous Trading: a 12-question knowledge check, as an alternative to 10 approved trades over two weeks. Only individual non-margin accounts are eligible, and IB Ireland, which serves Spain, is still listed as planned. ([source](https://www.interactivebrokers.com/en/trading/ai-integrations.php))
+- 2026-12-07: mybanx.io's own docs confirm that its read-only banking MCP covers Spain (2,000+ banks in 24 countries) and that it needs the BASIC plan, €50 a year before tax. It works with Claude, ChatGPT (paid plan, Developer mode) and Claude Desktop. ([source](https://apidocs.mybanx.io/docs/mybanx-for-claude))
+- 2026-12-02: cTrader's official MCP plugin enters the ChatGPT directory: it reads the account and helps prepare trade instructions that you turn into an order in cTrader yourself. cTrader is a platform for FX and CFDs, which are leveraged products. ([source](https://www.spotware.com/news/ctrader-mcp-plugin-enters-chatgpt/))
 - 2026-11-30: Scalable Capital now appears in Grok's connector directory, so Grok connects without pasting the server address. Scalable also lists Mistral, Perplexity, Cursor, Google Antigravity and Grok Bot as supported agents, and says you approve orders in the Scalable app. ([source](https://de.scalable.capital/en/agentic-investing))
 - 2026-11-30: Bitpanda adds a second way to connect: sign in with your Bitpanda account from inside ChatGPT, Claude or Eustella, with no API key. That route is read-only; to trade, the agent still needs an API key with trading permissions. ([source](https://docs.bitpanda.com/mcp-server-371916m0))
 - 2026-11-30: Coinbase adds spend limits for agents, enforced on its servers: a maximum per order and per rolling 24 hours, in USD, set at coinbase.com/settings/agents. Orders over a limit are refused, a limit of 0 pauses all agent orders, and cancels are never blocked. ([source](https://docs.cdp.coinbase.com/coinbase-for-agents/overview))

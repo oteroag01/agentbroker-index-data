@@ -229,7 +229,7 @@
     "title_en": "Added Questrade (Canada): hosted MCP; each order needs Questrade Push Approval.",
     "title_es": "Añadido Questrade (Canadá): MCP en la nube; cada orden requiere Questrade Push Approval.",
     "source_url": "https://www.questrade.com/learning/using-questrade/connect-your-questrade-account-to-ai",
-    "source_http_status": "200"
+    "source_http_status": "403"
   },
   {
     "date": "2026-10-19",
@@ -373,7 +373,7 @@
     "title_en": "Questrade's MCP now lists 14 supported agents (native connectors for Grok Bot and Cursor) and adds Custom Index, Flows and authorized-trader access; every order still needs Push Approval.",
     "title_es": "El MCP de Questrade ya admite 14 agentes (con conector nativo para Grok Bot y Cursor) y añade índices personalizados, Flows y acceso para operadores autorizados; cada orden sigue requiriendo Push Approval.",
     "source_url": "https://www.questrade.com/learning/using-questrade/connect-your-questrade-account-to-ai",
-    "source_http_status": "200"
+    "source_http_status": "403"
   },
   {
     "date": "2026-11-02",
@@ -485,6 +485,46 @@
     "title_en": "Coinbase adds spend limits for agents, enforced on its servers: a maximum per order and per rolling 24 hours, in USD, set at coinbase.com/settings/agents. Orders over a limit are refused, a limit of 0 pauses all agent orders, and cancels are never blocked.",
     "title_es": "Coinbase añade límites de gasto para agentes, aplicados en sus servidores: un máximo por orden y otro para las últimas 24 horas, en dólares, que se fijan en coinbase.com/settings/agents. Rechaza las órdenes que superan el límite, con un límite de 0 se pausan todas las órdenes del agente y cancelar nunca se bloquea.",
     "source_url": "https://docs.cdp.coinbase.com/coinbase-for-agents/overview",
+    "source_http_status": "200"
+  },
+  {
+    "date": "2026-12-02",
+    "provider_id": "ctrader",
+    "title_en": "cTrader's official MCP plugin enters the ChatGPT directory: it reads the account and helps prepare trade instructions that you turn into an order in cTrader yourself. cTrader is a platform for FX and CFDs, which are leveraged products.",
+    "title_es": "El plugin MCP oficial de cTrader llega al directorio de ChatGPT: consulta la cuenta y ayuda a preparar instrucciones de orden que tú conviertes en orden en cTrader. cTrader es una plataforma de forex y CFD, productos apalancados.",
+    "source_url": "https://www.spotware.com/news/ctrader-mcp-plugin-enters-chatgpt/",
+    "source_http_status": "200"
+  },
+  {
+    "date": "2026-12-07",
+    "provider_id": "etoro",
+    "title_en": "eToro changes how Claude and ChatGPT connect: both now use a custom connector with the URL https://mcp.public-api.etoro.com (ChatGPT on desktop only, with Developer mode on). Grok and Perplexity still list eToro in their connector directories.",
+    "title_es": "eToro cambia la forma de conectar Claude y ChatGPT: los dos usan ahora un conector personalizado con la URL https://mcp.public-api.etoro.com (ChatGPT, solo en escritorio y con el modo desarrollador activado). Grok y Perplexity siguen teniendo a eToro en su directorio de conectores.",
+    "source_url": "https://mcp.etoro.app/",
+    "source_http_status": "200"
+  },
+  {
+    "date": "2026-12-07",
+    "provider_id": "kraken",
+    "title_en": "Kraken CLI adds kraken auth login: you approve access on Kraken's own page and it saves a restricted key that can't withdraw and expires within 90 days. Over MCP, an order, withdrawal or transfer that waits more than 5 minutes for your confirmation is refused.",
+    "title_es": "Kraken CLI añade kraken auth login: apruebas el acceso en la propia página de Kraken y guarda una clave restringida que no permite retiradas y caduca a los 90 días. Por MCP, si una orden, retirada o transferencia espera tu confirmación más de 5 minutos, se rechaza.",
+    "source_url": "https://www.kraken.com/kraken-cli",
+    "source_http_status": "200"
+  },
+  {
+    "date": "2026-12-07",
+    "provider_id": "interactive-brokers",
+    "title_en": "IBKR adds a second way to qualify for Autonomous Trading: a 12-question knowledge check, as an alternative to 10 approved trades over two weeks. Only individual non-margin accounts are eligible, and IB Ireland, which serves Spain, is still listed as planned.",
+    "title_es": "IBKR añade otra forma de acceder a Autonomous Trading: un test de conocimientos de 12 preguntas, como alternativa a 10 operaciones aprobadas en dos semanas. Solo valen las cuentas individuales sin margen, e IB Ireland, la entidad que atiende a España, sigue como «prevista».",
+    "source_url": "https://www.interactivebrokers.com/en/trading/ai-integrations.php",
+    "source_http_status": "200"
+  },
+  {
+    "date": "2026-12-07",
+    "provider_id": "mybanx",
+    "title_en": "mybanx.io's own docs confirm that its read-only banking MCP covers Spain (2,000+ banks in 24 countries) and that it needs the BASIC plan, €50 a year before tax. It works with Claude, ChatGPT (paid plan, Developer mode) and Claude Desktop.",
+    "title_es": "La documentación de mybanx.io confirma que su MCP bancario de solo lectura cubre España (más de 2.000 bancos de 24 países) y que necesita el plan BASIC, 50 € al año más impuestos. Funciona con Claude, ChatGPT (plan de pago y modo desarrollador) y Claude Desktop.",
+    "source_url": "https://apidocs.mybanx.io/docs/mybanx-for-claude",
     "source_http_status": "200"
   }
 ]
