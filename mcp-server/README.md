@@ -26,6 +26,6 @@ The code is MIT-licensed ([LICENSE](LICENSE)). The data is CC BY 4.0 (see the re
 
 ## Directory listing
 
-The hosted server is listed on Glama: [AgentBroker Index](https://glama.ai/mcp/connectors/com.agentbrokerindex/agentbroker-index).
+The hosted server is listed on Glama: [AgentBroker Index](https://glama.ai/mcp/servers/oteroag01/agentbroker-index-data).
 
-[![AgentBroker Index MCP on Glama](https://glama.ai/mcp/connectors/com.agentbrokerindex/agentbroker-index/badges/score.svg)](https://glama.ai/mcp/connectors/com.agentbrokerindex/agentbroker-index)
+[![AgentBroker Index MCP on Glama](https://glama.ai/mcp/servers/oteroag01/agentbroker-index-data/badges/score.svg)](https://glama.ai/mcp/servers/oteroag01/agentbroker-index-data)
