@@ -526,5 +526,61 @@
     "title_es": "La documentación de mybanx.io confirma que su MCP bancario de solo lectura cubre España (más de 2.000 bancos de 24 países) y que necesita el plan BASIC, 50 € al año más impuestos. Funciona con Claude, ChatGPT (plan de pago y modo desarrollador) y Claude Desktop.",
     "source_url": "https://apidocs.mybanx.io/docs/mybanx-for-claude",
     "source_http_status": "200"
+  },
+  {
+    "date": "2026-12-07",
+    "provider_id": "lightyear",
+    "title_en": "Lightyear launches Agentic Investing: Claude, ChatGPT and other MCP apps can read your accounts and prepare orders, repeat orders and plans, which you approve in the Lightyear app within 15 minutes. The agent can't withdraw money or trade crypto. Lightyear Europe AS is registered with the CNMV to serve Spain.",
+    "title_es": "Lightyear lanza Agentic Investing: Claude, ChatGPT y otras apps compatibles con MCP pueden consultar tus cuentas y preparar órdenes, órdenes periódicas y planes, que apruebas en la app de Lightyear en un plazo de 15 minutos. El agente no puede retirar dinero ni operar con crypto. Lightyear Europe AS figura en el registro de la CNMV para prestar servicios en España.",
+    "source_url": "https://lightyear.com/en-gb/blog/agentic-investing-is-live",
+    "source_http_status": "200"
+  },
+  {
+    "date": "2026-12-14",
+    "provider_id": "etoro",
+    "title_en": "eToro changes its setup again: in Claude it now appears in the built-in connector directory (no custom URL), and in ChatGPT (desktop only) you add it under Plugins as a custom MCP server with the new address https://agent.public-api.etoro.com. eToro warns that opening and closing trades through ChatGPT may be unavailable for some users.",
+    "title_es": "eToro vuelve a cambiar la configuración: en Claude ya aparece en el directorio de conectores (sin URL personalizada) y en ChatGPT (solo en escritorio) se añade en Plugins como servidor MCP personalizado con la nueva dirección https://agent.public-api.etoro.com. eToro avisa de que abrir y cerrar operaciones desde ChatGPT puede no estar disponible para algunos usuarios.",
+    "source_url": "https://mcp.etoro.app/chatgpt",
+    "source_http_status": "200"
+  },
+  {
+    "date": "2026-12-14",
+    "provider_id": "scalable-capital",
+    "title_en": "Scalable Capital adds Gemini to its Agentic Investing guide: on the web, Customise > Connectors > + Custom, with the address https://mcp.scalable.capital/mcp. Each order still needs your approval in the Scalable app.",
+    "title_es": "Scalable Capital añade Gemini a su guía de Agentic Investing: en la web, Personalizar > Conectores > + Personalizado, con la dirección https://mcp.scalable.capital/mcp. Cada orden sigue necesitando tu aprobación en la app de Scalable.",
+    "source_url": "https://de.scalable.capital/en/agentic-investing",
+    "source_http_status": "200"
+  },
+  {
+    "date": "2026-12-14",
+    "provider_id": "coinbase",
+    "title_en": "Coinbase documents a local MCP over stdio (coinbase mcp, with a CDP API key) for headless servers and terminal clients. For eligible non-US accounts, Deribit options are discovery and position reads only: the agent can't place option orders.",
+    "title_es": "Coinbase documenta un MCP local por stdio (coinbase mcp, con una clave API de CDP) para servidores sin interfaz gráfica y clientes de terminal. En las cuentas no estadounidenses elegibles, con las opciones de Deribit el agente solo busca contratos y consulta posiciones: no puede lanzar órdenes de opciones.",
+    "source_url": "https://docs.cdp.coinbase.com/coinbase-for-agents/skill",
+    "source_http_status": "200"
+  },
+  {
+    "date": "2026-12-14",
+    "provider_id": "ctrader",
+    "title_en": "cTrader's help page now lists Claude.ai (remote MCP) and a read-only agent plugin for ChatGPT and Codex that creates links to the cTrader order form. cTrader is a platform for FX and CFDs, which are leveraged products.",
+    "title_es": "La ayuda de cTrader incluye ahora Claude.ai (MCP remoto) y un plugin de solo lectura para ChatGPT y Codex que crea enlaces al formulario de órdenes de cTrader. cTrader es una plataforma de forex y CFD, productos apalancados.",
+    "source_url": "https://help.ctrader.com/ctrader-ai-agent-connect/",
+    "source_http_status": "200"
+  },
+  {
+    "date": "2026-12-14",
+    "provider_id": "public",
+    "title_en": "Public.com's MCP page now lists Cursor and Gemini alongside Claude, ChatGPT, Grok, Muse and Perplexity. US accounts only.",
+    "title_es": "La página del MCP de Public.com incluye ahora Cursor y Gemini, además de Claude, ChatGPT, Grok, Muse y Perplexity. Solo para cuentas de EE. UU.",
+    "source_url": "https://public.com/mcp-trading",
+    "source_http_status": "200"
+  },
+  {
+    "date": "2026-12-14",
+    "provider_id": "scalable-capital",
+    "title_en": "Scalable's help centre spells out order approval over MCP: only the full-access level can buy or sell, you review costs and warnings and confirm each order in a separate step, and every order must also be confirmed in the Scalable app with 2FA.",
+    "title_es": "El centro de ayuda de Scalable detalla cómo se aprueban las órdenes por MCP: solo el nivel de acceso total permite comprar o vender, revisas costes y avisos y confirmas cada orden en un paso aparte, y además cada orden hay que confirmarla en la app de Scalable con 2FA.",
+    "source_url": "https://help.scalable.capital/en/agentic-investing-aac939f8/how-are-orders-approved-and-protected-when-using-scalabl-d16595b5",
+    "source_http_status": "200"
   }
 ]

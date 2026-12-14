@@ -10,13 +10,13 @@ Read-only MCP server (search, compare and inspect providers): hosted at https://
 
 | | |
 |---|---|
-| Providers | 68 (45 with an official AI-agent product) |
-| Capability | place_orders 41, none 19, read_only 6, draft_orders 2 |
-| Authorised to serve Spain | 38 (checked against CNMV, Banco de España and ESMA registers) |
-| ESMA interim MiCA register | 401 authorised CASPs (checked 2026-11-16) |
+| Providers | 69 (46 with an official AI-agent product) |
+| Capability | place_orders 41, none 19, read_only 6, draft_orders 3 |
+| Authorised to serve Spain | 39 (checked against CNMV, Banco de España and ESMA registers) |
+| ESMA interim MiCA register | 423 authorised CASPs (checked 2026-12-14) |
 | Argentina / Mexico (pilot) | 4 providers with Argentina data, 4 with Mexico data (Interactive Brokers, IOL invertironline, Ripio, Bitso, Webull México) |
-| Asset types (new) | 42 of 45 official providers with at least one sourced asset cell; 430 of 630 cells still unconfirmed |
-| Data version | 2026-12-07 (records last re-checked 2026-12-07) |
+| Asset types (new) | 43 of 46 official providers with at least one sourced asset cell; 438 of 644 cells still unconfirmed |
+| Data version | 2026-12-14 (records last re-checked 2026-12-14) |
 
 ## Files
 - `data/providers.json`: full records (nested licence object).
@@ -59,6 +59,6 @@ Read-only MCP server (search, compare and inspect providers): hosted at https://
 Data: [CC BY 4.0](LICENSE). Credit "AgentBroker Index (agentbrokerindex.com)", link to the licence and say if you changed anything. Provider names and trademarks belong to their owners.
 
 ```
-AgentBroker Index (2026). AgentBroker Index dataset: AI-agent access to brokers, banks and crypto exchanges (version 2026-12-07). https://agentbrokerindex.com/ . Licensed CC BY 4.0.
+AgentBroker Index (2026). AgentBroker Index dataset: AI-agent access to brokers, banks and crypto exchanges (version 2026-12-14). https://agentbrokerindex.com/ . Licensed CC BY 4.0.
 ```
 See also [CITATION.cff](CITATION.cff). The canonical, live version is https://agentbrokerindex.com/data/providers.json.
