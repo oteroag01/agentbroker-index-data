@@ -117,7 +117,7 @@
     "title_en": "Interactive Brokers opens its AI integration to any MCP tool (drafts only).",
     "title_es": "Interactive Brokers abre su integración a cualquier herramienta MCP (solo borradores).",
     "source_url": "https://www.interactivebrokers.com/en/general/about/mediaRelations/7-28-26.php",
-    "source_http_status": "200"
+    "source_http_status": "403"
   },
   {
     "date": "2026-08",
@@ -580,6 +580,14 @@
     "provider_id": "scalable-capital",
     "title_en": "Scalable's help centre spells out order approval over MCP: only the full-access level can buy or sell, you review costs and warnings and confirm each order in a separate step, and every order must also be confirmed in the Scalable app with 2FA.",
     "title_es": "El centro de ayuda de Scalable detalla cómo se aprueban las órdenes por MCP: solo el nivel de acceso total permite comprar o vender, revisas costes y avisos y confirmas cada orden en un paso aparte, y además cada orden hay que confirmarla en la app de Scalable con 2FA.",
+    "source_url": "https://help.scalable.capital/en/agentic-investing-aac939f8/how-are-orders-approved-and-protected-when-using-scalabl-d16595b5",
+    "source_http_status": "200"
+  },
+  {
+    "date": "2026-12-14",
+    "provider_id": "scalable-capital",
+    "title_en": "Relabelled: we now count Scalable Capital as draft-only. Per its help centre, an AI agent can only prepare buy or sell orders, and every order submitted via Scalable MCP must be confirmed by you in the Scalable app with 2FA; an AI agent cannot place an order without your explicit confirmation.",
+    "title_es": "Cambio de etiqueta: ahora contamos Scalable Capital como entidad donde el agente solo prepara órdenes. Según su centro de ayuda, la IA solo puede preparar órdenes de compra o venta, y cada orden enviada a través del MCP de Scalable tienes que confirmarla tú en la app de Scalable con 2FA; un agente de IA no puede lanzar una orden sin tu confirmación expresa.",
     "source_url": "https://help.scalable.capital/en/agentic-investing-aac939f8/how-are-orders-approved-and-protected-when-using-scalabl-d16595b5",
     "source_http_status": "200"
   }

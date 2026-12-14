@@ -11,7 +11,7 @@ Read-only MCP server (search, compare and inspect providers): hosted at https://
 | | |
 |---|---|
 | Providers | 69 (46 with an official AI-agent product) |
-| Capability | place_orders 41, none 19, read_only 6, draft_orders 3 |
+| Capability | place_orders 40, none 19, read_only 6, draft_orders 4 |
 | Authorised to serve Spain | 39 (checked against CNMV, Banco de España and ESMA registers) |
 | ESMA interim MiCA register | 423 authorised CASPs (checked 2026-12-14) |
 | Argentina / Mexico (pilot) | 4 providers with Argentina data, 4 with Mexico data (Interactive Brokers, IOL invertironline, Ripio, Bitso, Webull México) |

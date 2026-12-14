@@ -21,9 +21,9 @@
       "Google Antigravity",
       "Grok Bot"
     ],
-    "capability": "place_orders",
-    "limits": "Agent prepares orders; you approve each order in the Scalable app before execution, with a 2FA confirmation. Permission levels: read-only, restricted or full access; buy and sell orders are only possible with full access. Payments are never handled by agents. Access can be switched off any time.",
-    "limits_es": "El agente prepara órdenes y tú apruebas cada una en la app de Scalable antes de que se ejecute, con confirmación 2FA. Niveles de permiso: solo lectura, restringido o total; solo con acceso total se pueden comprar o vender. Los agentes nunca gestionan pagos. Puedes desactivar el acceso en cualquier momento.",
+    "capability": "draft_orders",
+    "limits": "Draft orders only: the agent prepares orders, and every order must be confirmed by you in the Scalable app with 2FA before it is submitted. Permission levels: read-only, restricted or full access; buy and sell orders are only possible with full access. Payments are never handled by agents. Access can be switched off any time.",
+    "limits_es": "Solo prepara órdenes: el agente las prepara y tú tienes que confirmar cada una en la app de Scalable con 2FA antes de que se envíe. Niveles de permiso: solo lectura, restringido o total; solo con acceso total se pueden comprar o vender. Los agentes nunca gestionan pagos. Puedes desactivar el acceso en cualquier momento.",
     "availability": {
       "spain": "account_only",
       "eu": "account_only",
@@ -106,15 +106,15 @@
         "agent": "trade",
         "platform": true,
         "source": "https://de.scalable.capital/en/agentic-investing",
-        "note": "Scalable's own example: changing the limit of a Siemens buy order. You approve every order.",
-        "note_es": "Ejemplo de la propia Scalable: cambiar el límite de una orden de compra de Siemens. Cada orden la apruebas tú."
+        "note": "Scalable's own example: changing the limit of a Siemens buy order. The agent prepares orders; each one needs your confirmation plus 2FA in the Scalable app.",
+        "note_es": "Ejemplo de la propia Scalable: cambiar el límite de una orden de compra de Siemens. El agente prepara órdenes; cada una necesita tu confirmación y 2FA en la app de Scalable."
       },
       "etfs": {
         "agent": "trade",
         "platform": true,
         "source": "https://de.scalable.capital/en/agentic-investing",
-        "note": "Includes preparing ETF savings plans (for example, the Scalable World ETF).",
-        "note_es": "Incluye preparar planes de ahorro en ETF (por ejemplo, el Scalable World ETF)."
+        "note": "The agent prepares orders; each one needs your confirmation plus 2FA in the Scalable app. Includes preparing ETF savings plans (for example, the Scalable World ETF).",
+        "note_es": "El agente prepara órdenes; cada una necesita tu confirmación y 2FA en la app de Scalable. Incluye preparar planes de ahorro en ETF (por ejemplo, el Scalable World ETF)."
       },
       "funds": {
         "agent": "unknown",
