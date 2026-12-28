@@ -37,10 +37,10 @@
       "https://help.scalable.capital/en/agentic-investing-aac939f8/how-are-orders-approved-and-protected-when-using-scalabl-d16595b5",
       "https://fensory.com/best/agentic-trading-platforms-non-us"
     ],
-    "notes": "MCP endpoint https://mcp.scalable.capital/mcp; activate under Profile > Security > Agentic Investing. Scalable operates in Germany, Austria, Italy, Spain, France and the Netherlands (per Fensory); the agent feature's own country list is not published. Launch date per Fensory. Since late Nov 2026 Scalable Capital is listed in Grok's connector directory (no server address needed); other agents use the MCP address. Since Dec 2026 Scalable's page also covers Gemini on the web: Customise > Connectors > + Custom, with the same MCP address.",
-    "notes_es": "URL del MCP: https://mcp.scalable.capital/mcp; se activa en Perfil > Seguridad > Agentic Investing. Scalable opera en España, Alemania, Austria, Italia, Francia y Países Bajos (según Fensory); no publica en qué países funciona el acceso para agentes. Desde finales de nov 2026, Scalable Capital aparece en el directorio de conectores de Grok (no hace falta la dirección del servidor); el resto de agentes usa la dirección del MCP. Desde dic 2026, la página de Scalable explica también cómo conectarlo en Gemini (web): Personalizar > Conectores > + Personalizado, con la misma dirección del MCP.",
+    "notes": "MCP endpoint https://mcp.scalable.capital/mcp; activate under Profile > Security > Agentic Investing. Scalable operates in Germany, Austria, Italy, Spain, France and the Netherlands (per Fensory); the agent feature's own country list is not published. Launch date per Fensory. Since late Nov 2026 Scalable Capital is listed in Grok's connector directory (no server address needed); other agents use the MCP address. Since late Dec 2026 Scalable's page tells ChatGPT and Claude users to add the official Scalable Capital plugin/connector with one click, or to enter the MCP address; the separate Gemini and Codex setup steps shown earlier are no longer on the page. Orders still need your confirmation in the Scalable app with 2FA (help centre, checked 28 Dec 2026).",
+    "notes_es": "URL del MCP: https://mcp.scalable.capital/mcp; se activa en Perfil > Seguridad > Agentic Investing. Scalable opera en España, Alemania, Austria, Italia, Francia y Países Bajos (según Fensory); no publica en qué países funciona el acceso para agentes. Desde finales de nov 2026, Scalable Capital aparece en el directorio de conectores de Grok (no hace falta la dirección del servidor); el resto de agentes usa la dirección del MCP. Desde finales de dic 2026, la página de Scalable indica a quien usa ChatGPT o Claude que añada el plugin o conector oficial de Scalable Capital con un clic, o que introduzca la dirección del MCP; los pasos específicos para Gemini y Codex que aparecían antes ya no están en la página. Las órdenes siguen necesitando tu confirmación en la app de Scalable con 2FA (centro de ayuda, consultado el 28 dic 2026).",
     "affiliate_url": "",
-    "last_checked": "2026-12-14",
+    "last_checked": "2026-12-28",
     "aliases": [
       "scalable",
       "scalable broker"
@@ -188,7 +188,7 @@
       "note_es": "La CLI oficial admite órdenes por importe, pero rechaza cantidades fraccionadas de acciones; Scalable no aclara si las órdenes por importe se ejecutan en fracciones."
     },
     "assets_checked": "2026-10-26",
-    "date_modified": "2026-12-14",
+    "date_modified": "2026-12-28",
     "license": "CC-BY-4.0"
   },
   {
@@ -233,7 +233,7 @@
     "notes": "In the EU the service is provided by Lightyear Europe AS (Estonia); Lightyear has a Spanish-language Agentic Investing page, and per UKTN the feature is live in all 26 countries where Lightyear operates. Claude connects as a custom connector, ChatGPT through the Lightyear plugin. Once you approve a repeat order or start a plan, it keeps buying on schedule without asking again; watchlist, price-alert and plan-draft changes happen without approval. Balances use prices delayed by at least 15 minutes.",
     "notes_es": "En la UE presta el servicio Lightyear Europe AS (Estonia); Lightyear tiene una página de Agentic Investing en español y, según UKTN, la función está activa en los 26 países donde opera. En Claude se añade como conector personalizado y en ChatGPT, con el plugin de Lightyear. Cuando apruebas una orden periódica o pones en marcha un plan, sigue comprando según el calendario sin volver a pedirte permiso; los cambios en listas de seguimiento, alertas de precio y borradores de planes no necesitan tu aprobación. Los saldos usan precios con al menos 15 minutos de retraso.",
     "affiliate_url": "",
-    "last_checked": "2026-12-14",
+    "last_checked": "2026-12-28",
     "aliases": [
       "light year",
       "lightyear agentic investing"
@@ -383,6 +383,489 @@
     "license": "CC-BY-4.0"
   },
   {
+    "id": "nordnet",
+    "name": "Nordnet",
+    "type": "broker",
+    "hq": "Sweden",
+    "integration": [
+      "mcp_hosted"
+    ],
+    "official": true,
+    "assistants": [
+      "Claude",
+      "ChatGPT",
+      "Any MCP client"
+    ],
+    "capability": "place_orders",
+    "limits": "Nordnet MCP, invite-only beta since 17 Dec 2026 for selected Nordic customers; broader launch planned for early 2027. Read access by default (holdings, transactions, sector and region split). Trading is opt-in, with two modes: you approve each order, or autonomous trading within your own instructions. Stock orders only for now.",
+    "limits_es": "Nordnet MCP, en beta solo por invitación desde el 17 dic 2026 para algunos clientes de los países nórdicos; el lanzamiento general está previsto para principios de 2027. Por defecto solo da acceso de lectura (posiciones, movimientos y reparto por sectores y regiones). Operar es opcional y tiene dos modos: apruebas cada orden o dejas que el agente opere solo, siempre según tus instrucciones. De momento, solo órdenes de acciones.",
+    "availability": {
+      "spain": "no",
+      "eu": "yes",
+      "us": "no",
+      "ar": "unknown",
+      "mx": "unknown"
+    },
+    "launch_date": "2026-12-17",
+    "source_url": "https://nordnetab.com/press_release/nordnet-first-in-the-nordics-to-enable-autonomous-stock-trading-via-ai-starts-beta-test-with-customers/",
+    "notes": "Nordnet serves Sweden, Norway, Denmark and Finland; not available in Spain. Beta is invite-only, so the connection address is not public.",
+    "notes_es": "Nordnet opera en Suecia, Noruega, Dinamarca y Finlandia; no está disponible en España. La beta es solo por invitación, así que la dirección de conexión no es pública.",
+    "evidence_urls": [],
+    "affiliate_url": "",
+    "last_checked": "2026-12-28",
+    "aliases": [],
+    "source_http_status": "200",
+    "licence": {
+      "legal_entity": "Nordnet Bank AB",
+      "regulator": "Finansinspektionen (Sweden)",
+      "es_status": "unverified",
+      "es_authorised": "unverified",
+      "basis_en": "Not verified against the CNMV registers yet; Nordnet serves the Nordic countries only",
+      "basis_es": "Aún no verificado en los registros de la CNMV; Nordnet solo opera en los países nórdicos",
+      "register_url": "https://www.cnmv.es/portal/consultas/busquedaporentidad?lang=es",
+      "mica_status": "n_a",
+      "mica_entity": "",
+      "cfd": false,
+      "cfd_only": false,
+      "leveraged": false,
+      "note_en": "",
+      "note_es": "",
+      "authorisation_checked": "2026-12-21",
+      "regulator_es": "Finansinspektionen (Suecia)",
+      "legal_entity_es": "Nordnet Bank AB",
+      "mica_entity_es": "",
+      "latam": {
+        "ar": {
+          "status": "unknown",
+          "entity": "",
+          "register_no": "",
+          "register_url": "",
+          "note_en": "",
+          "note_es": "",
+          "source": "",
+          "checked": ""
+        },
+        "mx": {
+          "status": "unknown",
+          "entity": "",
+          "register_no": "",
+          "register_url": "",
+          "note_en": "",
+          "note_es": "",
+          "source": "",
+          "checked": ""
+        }
+      }
+    },
+    "hq_es": "Suecia",
+    "assistants_es": [
+      "Claude",
+      "ChatGPT",
+      "Cualquier cliente MCP"
+    ],
+    "assets": {
+      "stocks": {
+        "agent": "unknown",
+        "platform": null,
+        "source": null
+      },
+      "etfs": {
+        "agent": "unknown",
+        "platform": null,
+        "source": null
+      },
+      "funds": {
+        "agent": "unknown",
+        "platform": null,
+        "source": null
+      },
+      "pension_plans": {
+        "agent": "unknown",
+        "platform": null,
+        "source": null
+      },
+      "bonds": {
+        "agent": "unknown",
+        "platform": null,
+        "source": null
+      },
+      "options": {
+        "agent": "unknown",
+        "platform": null,
+        "source": null
+      },
+      "futures": {
+        "agent": "unknown",
+        "platform": null,
+        "source": null
+      },
+      "crypto_spot": {
+        "agent": "unknown",
+        "platform": null,
+        "source": null
+      },
+      "perps": {
+        "agent": "unknown",
+        "platform": null,
+        "source": null
+      },
+      "cfds": {
+        "agent": "unknown",
+        "platform": null,
+        "source": null
+      },
+      "tokenized": {
+        "agent": "unknown",
+        "platform": null,
+        "source": null
+      },
+      "fx": {
+        "agent": "unknown",
+        "platform": null,
+        "source": null
+      },
+      "commodities": {
+        "agent": "unknown",
+        "platform": null,
+        "source": null
+      },
+      "cash_savings": {
+        "agent": "unknown",
+        "platform": null,
+        "source": null
+      }
+    },
+    "fractional": null,
+    "fractional_meta": {
+      "source": null
+    },
+    "assets_checked": null,
+    "date_modified": "2026-12-21",
+    "license": "CC-BY-4.0"
+  },
+  {
+    "id": "metrotrade",
+    "name": "MetroTrade",
+    "type": "broker",
+    "hq": "US",
+    "integration": [
+      "mcp_hosted"
+    ],
+    "official": true,
+    "assistants": [
+      "Claude",
+      "ChatGPT"
+    ],
+    "capability": "read_only",
+    "limits": "MetroTrade MCP (Dec 2026): read-only access to demo and live futures accounts: balances, trade history, open positions and working orders. It can't place, change or cancel orders.",
+    "limits_es": "MetroTrade MCP (dic 2026): acceso de solo lectura a cuentas de futuros demo y reales: saldos, historial de operaciones, posiciones abiertas y órdenes en curso. No puede enviar, modificar ni cancelar órdenes.",
+    "availability": {
+      "spain": "unknown",
+      "eu": "unknown",
+      "us": "yes",
+      "ar": "unknown",
+      "mx": "unknown"
+    },
+    "launch_date": "2026-12-15",
+    "source_url": "https://www.metrotrade.com/platform/mcp/",
+    "evidence_urls": [
+      "https://www.financemagnates.com/forex/brokers/exclusive-metrotrade-clients-can-now-ask-claude-and-chatgpt-about-their-futures-trades/"
+    ],
+    "notes": "Copy your connector URL from the MetroTrade MCP panel in the client portal; in Claude add it as a custom connector, in ChatGPT as a custom MCP server with OAuth. Disconnect under Connected apps. US futures broker; launch date per Finance Magnates.",
+    "notes_es": "La URL del conector se copia en el panel MetroTrade MCP del portal de cliente; en Claude se añade como conector personalizado y en ChatGPT, como servidor MCP personalizado con OAuth. Se desconecta en Apps conectadas. Bróker de futuros de EE. UU.; fecha de lanzamiento según Finance Magnates.",
+    "affiliate_url": "",
+    "last_checked": "2026-12-28",
+    "aliases": [],
+    "source_http_status": "200",
+    "licence": {
+      "legal_entity": "MetroTrade (US)",
+      "regulator": "CFTC / NFA (US)",
+      "es_status": "unverified",
+      "es_authorised": "unverified",
+      "basis_en": "US futures introducing broker; authorisation to serve Spain not verified",
+      "basis_es": "Introducing broker de futuros de EE. UU.; no se ha verificado si puede prestar servicios en España",
+      "register_url": "https://www.cnmv.es/portal/consultas/busquedaporentidad?lang=es",
+      "mica_status": "n_a",
+      "mica_entity": "",
+      "cfd": false,
+      "cfd_only": false,
+      "leveraged": true,
+      "note_en": "",
+      "note_es": "",
+      "authorisation_checked": "2026-12-21",
+      "regulator_es": "CFTC / NFA (EE. UU.)",
+      "legal_entity_es": "MetroTrade (EE. UU.)",
+      "mica_entity_es": "",
+      "latam": {
+        "ar": {
+          "status": "unknown",
+          "entity": "",
+          "register_no": "",
+          "register_url": "",
+          "note_en": "",
+          "note_es": "",
+          "source": "",
+          "checked": ""
+        },
+        "mx": {
+          "status": "unknown",
+          "entity": "",
+          "register_no": "",
+          "register_url": "",
+          "note_en": "",
+          "note_es": "",
+          "source": "",
+          "checked": ""
+        }
+      }
+    },
+    "hq_es": "EE. UU.",
+    "assistants_es": [
+      "Claude",
+      "ChatGPT"
+    ],
+    "assets": {
+      "stocks": {
+        "agent": "unknown",
+        "platform": null,
+        "source": null
+      },
+      "etfs": {
+        "agent": "unknown",
+        "platform": null,
+        "source": null
+      },
+      "funds": {
+        "agent": "unknown",
+        "platform": null,
+        "source": null
+      },
+      "pension_plans": {
+        "agent": "unknown",
+        "platform": null,
+        "source": null
+      },
+      "bonds": {
+        "agent": "unknown",
+        "platform": null,
+        "source": null
+      },
+      "options": {
+        "agent": "unknown",
+        "platform": null,
+        "source": null
+      },
+      "futures": {
+        "agent": "unknown",
+        "platform": null,
+        "source": null
+      },
+      "crypto_spot": {
+        "agent": "unknown",
+        "platform": null,
+        "source": null
+      },
+      "perps": {
+        "agent": "unknown",
+        "platform": null,
+        "source": null
+      },
+      "cfds": {
+        "agent": "unknown",
+        "platform": null,
+        "source": null
+      },
+      "tokenized": {
+        "agent": "unknown",
+        "platform": null,
+        "source": null
+      },
+      "fx": {
+        "agent": "unknown",
+        "platform": null,
+        "source": null
+      },
+      "commodities": {
+        "agent": "unknown",
+        "platform": null,
+        "source": null
+      },
+      "cash_savings": {
+        "agent": "unknown",
+        "platform": null,
+        "source": null
+      }
+    },
+    "fractional": null,
+    "fractional_meta": {
+      "source": null
+    },
+    "assets_checked": null,
+    "date_modified": "2026-12-21",
+    "license": "CC-BY-4.0"
+  },
+  {
+    "id": "axi",
+    "name": "Axi",
+    "type": "broker",
+    "hq": "Australia",
+    "integration": [
+      "mcp_hosted"
+    ],
+    "official": true,
+    "assistants": [
+      "Claude",
+      "Claude Code"
+    ],
+    "capability": "place_orders",
+    "limits": "Axi MT5 MCP (alpha), hosted at https://mcp.axi.com/mcp with OAuth. MT5 accounts only. Reads accounts, balance, margin, prices, positions and history, and can open, modify or close positions and place pending orders; each trade action needs your explicit approval in the chat. CFDs.",
+    "limits_es": "Axi MT5 MCP (en fase alfa), en https://mcp.axi.com/mcp con OAuth. Solo cuentas MT5. Consulta cuentas, saldo, margen, precios, posiciones e historial, y puede abrir, modificar o cerrar posiciones y enviar órdenes pendientes; cada operación necesita tu aprobación expresa en el chat. CFD.",
+    "availability": {
+      "spain": "unknown",
+      "eu": "unknown",
+      "us": "no",
+      "ar": "unknown",
+      "mx": "unknown"
+    },
+    "launch_date": "2026-10-15",
+    "source_url": "https://mcp.axi.com/",
+    "evidence_urls": [
+      "https://fxnewsgroup.com/forex-news/retail-forex/axi-opens-its-mcp-connection-to-grok-and-claude/"
+    ],
+    "notes": "Axi's own MCP page names Claude and Claude Code; press reports (14 Dec 2026) also mention Grok, not yet on Axi's page. The page footer names AxiTrader LLC (St Vincent and the Grenadines); which Axi entity serves Spain is not stated on the MCP page.",
+    "notes_es": "La página del MCP de Axi menciona Claude y Claude Code; la prensa (14 dic 2026) habla también de Grok, que aún no aparece en la página de Axi. El pie de página cita a AxiTrader LLC (San Vicente y las Granadinas); la página del MCP no indica qué entidad de Axi presta servicio en España.",
+    "affiliate_url": "",
+    "last_checked": "2026-12-28",
+    "aliases": [],
+    "source_http_status": "200",
+    "licence": {
+      "legal_entity": "AxiTrader LLC (per the MCP page)",
+      "regulator": "FSA (St Vincent and the Grenadines)",
+      "es_status": "unverified",
+      "es_authorised": "unverified",
+      "basis_en": "Which Axi entity serves Spain is not verified",
+      "basis_es": "No se ha verificado qué entidad de Axi presta servicio en España",
+      "register_url": "https://www.cnmv.es/portal/consultas/busquedaporentidad?lang=es",
+      "mica_status": "n_a",
+      "mica_entity": "",
+      "cfd": true,
+      "cfd_only": true,
+      "leveraged": false,
+      "note_en": "",
+      "note_es": "",
+      "authorisation_checked": "2026-12-21",
+      "regulator_es": "FSA (St Vincent and the Grenadines)",
+      "legal_entity_es": "AxiTrader LLC (per the MCP page)",
+      "mica_entity_es": "",
+      "latam": {
+        "ar": {
+          "status": "unknown",
+          "entity": "",
+          "register_no": "",
+          "register_url": "",
+          "note_en": "",
+          "note_es": "",
+          "source": "",
+          "checked": ""
+        },
+        "mx": {
+          "status": "unknown",
+          "entity": "",
+          "register_no": "",
+          "register_url": "",
+          "note_en": "",
+          "note_es": "",
+          "source": "",
+          "checked": ""
+        }
+      }
+    },
+    "hq_es": "Australia",
+    "assistants_es": [
+      "Claude",
+      "Claude Code"
+    ],
+    "assets": {
+      "stocks": {
+        "agent": "unknown",
+        "platform": null,
+        "source": null
+      },
+      "etfs": {
+        "agent": "unknown",
+        "platform": null,
+        "source": null
+      },
+      "funds": {
+        "agent": "unknown",
+        "platform": null,
+        "source": null
+      },
+      "pension_plans": {
+        "agent": "unknown",
+        "platform": null,
+        "source": null
+      },
+      "bonds": {
+        "agent": "unknown",
+        "platform": null,
+        "source": null
+      },
+      "options": {
+        "agent": "unknown",
+        "platform": null,
+        "source": null
+      },
+      "futures": {
+        "agent": "unknown",
+        "platform": null,
+        "source": null
+      },
+      "crypto_spot": {
+        "agent": "unknown",
+        "platform": null,
+        "source": null
+      },
+      "perps": {
+        "agent": "unknown",
+        "platform": null,
+        "source": null
+      },
+      "cfds": {
+        "agent": "unknown",
+        "platform": null,
+        "source": null
+      },
+      "tokenized": {
+        "agent": "unknown",
+        "platform": null,
+        "source": null
+      },
+      "fx": {
+        "agent": "unknown",
+        "platform": null,
+        "source": null
+      },
+      "commodities": {
+        "agent": "unknown",
+        "platform": null,
+        "source": null
+      },
+      "cash_savings": {
+        "agent": "unknown",
+        "platform": null,
+        "source": null
+      }
+    },
+    "fractional": null,
+    "fractional_meta": {
+      "source": null
+    },
+    "assets_checked": null,
+    "date_modified": "2026-12-21",
+    "license": "CC-BY-4.0"
+  },
+  {
     "id": "myinvestor",
     "name": "MyInvestor",
     "type": "broker",
@@ -419,7 +902,7 @@
     "notes": "Connector URL https://mcp.myinvestor.es/mcp. Reported as the first European investment platform to put its catalogue inside ChatGPT/Claude. Read-only catalogue, not account data. Gemini support added by Nov 2026: in gemini.google.com, Settings > Connected apps > Add custom app (Free plan: one custom connector), per MyInvestor.",
     "notes_es": "URL del conector: https://mcp.myinvestor.es/mcp. Primera plataforma europea en integrar su catálogo en ChatGPT/Claude, según la prensa. Catálogo de solo lectura, sin datos de cuenta. Desde noviembre de 2026 también funciona con Gemini: en gemini.google.com, Ajustes > Apps conectadas > Añadir app personalizada (el plan gratuito admite un solo conector personalizado), según MyInvestor.",
     "affiliate_url": "",
-    "last_checked": "2026-12-14",
+    "last_checked": "2026-12-28",
     "aliases": [
       "my investor",
       "andbank"
@@ -593,7 +1076,7 @@
     "notes_es": "Los agentes pueden leer cartera, rentabilidad, movimientos y comisiones con la API oficial de solo lectura. El MCP (dacmail/indexa-capital-mcp-server) es de la comunidad, no de Indexa.",
     "affiliate_url": "",
     "launch_date": "unknown",
-    "last_checked": "2026-12-14",
+    "last_checked": "2026-12-28",
     "aliases": [
       "indexa"
     ],
@@ -750,7 +1233,7 @@
     "evidence_urls": [],
     "affiliate_url": "",
     "launch_date": "unknown",
-    "last_checked": "2026-12-14",
+    "last_checked": "2026-12-28",
     "aliases": [
       "traderepublic",
       "tr"
@@ -908,7 +1391,7 @@
     "notes_es": "Estado según guía de terceros; no encontramos integración oficial para IA a 16 oct 2026.",
     "affiliate_url": "",
     "launch_date": "unknown",
-    "last_checked": "2026-12-14",
+    "last_checked": "2026-12-28",
     "aliases": [
       "flatex"
     ],
@@ -1063,7 +1546,7 @@
     "evidence_urls": [],
     "affiliate_url": "",
     "launch_date": "unknown",
-    "last_checked": "2026-12-14",
+    "last_checked": "2026-12-28",
     "aliases": [
       "x-trade brokers",
       "xstation"
@@ -1232,7 +1715,7 @@
     "notes": "Announced 4 Feb 2026 by Trading 212 staff in its official community ('What's new'); the GitHub org trading212-labs links to trading212.com. Works with AgentSkills-compatible tools (Claude Code, OpenClaw, Codex, Cursor); no MCP server and no ChatGPT/Claude.ai app. Spain is served by Trading 212 EU GmbH (BaFin); the skill's own country list is not published. MCP servers for Trading 212 remain community projects. Live-by-default: the skill's README and SKILL.md (checked 19 Oct 2026) say T212_ENV is optional and defaults to \"live\"; the SKILL.md also tells the agent to ask whether you want LIVE or DEMO before making API calls.",
     "notes_es": "Anunciado el 4 feb 2026 por personal de Trading 212 en su comunidad oficial («What's new»); la organización de GitHub trading212-labs enlaza a trading212.com. Funciona con herramientas compatibles con AgentSkills (Claude Code, OpenClaw, Codex, Cursor); sin servidor MCP ni app en ChatGPT/Claude.ai. En España opera Trading 212 EU GmbH (BaFin); la skill no publica lista de países. Los servidores MCP para Trading 212 siguen siendo proyectos de la comunidad. Real por defecto: el README y el SKILL.md de la skill (revisados el 19 oct 2026) indican que T212_ENV es opcional y vale \"live\" por defecto; el SKILL.md también pide al agente que pregunte si quieres LIVE o DEMO antes de llamar a la API.",
     "affiliate_url": "",
-    "last_checked": "2026-12-14",
+    "last_checked": "2026-12-28",
     "aliases": [
       "t212",
       "trading212"
@@ -1411,7 +1894,7 @@
     "notes_es": "Solo clientes de desarrollo (no aparecen ChatGPT ni Claude.ai). Fensory lo clasificaba como solo lectura; la página oficial ya incluye lanzar órdenes.",
     "affiliate_url": "",
     "launch_date": "unknown",
-    "last_checked": "2026-12-14",
+    "last_checked": "2026-12-28",
     "aliases": [
       "freedom finance",
       "tradernet",
@@ -1579,7 +2062,7 @@
     "notes_es": "La capacidad refleja la API para desarrolladores, no un acceso para agentes pensado para clientes.",
     "affiliate_url": "",
     "launch_date": "unknown",
-    "last_checked": "2026-12-14",
+    "last_checked": "2026-12-28",
     "aliases": [
       "saxo bank",
       "saxotrader"
@@ -1754,14 +2237,14 @@
     "notes": "Connector URL https://api.ibkr.com/v1/api/mcp-public. 28 Jul 2026: opened to any MCP tool (previously ChatGPT/Claude/Grok marketplaces only). IBKR says AI Integration is not available in India or Japan; Argentina and Mexico are on IBKR's list of countries where residents can open an account. Gemini support 'coming soon' per IBKR.",
     "notes_es": "URL del conector: https://api.ibkr.com/v1/api/mcp-public. El 28 jul 2026 se abrió a cualquier herramienta MCP (antes solo ChatGPT, Claude y Grok). Según IBKR, la integración con IA no está disponible en India ni Japón; Argentina y México figuran en su lista de países cuyos residentes pueden abrir cuenta. IBKR anuncia que Gemini llegará «pronto».",
     "affiliate_url": "",
-    "last_checked": "2026-12-14",
+    "last_checked": "2026-12-28",
     "aliases": [
       "ibkr",
       "ib",
       "interactive",
       "tws"
     ],
-    "source_http_status": "200",
+    "source_http_status": "403",
     "licence": {
       "legal_entity": "Interactive Brokers Ireland Limited",
       "regulator": "Central Bank of Ireland",
@@ -1948,7 +2431,7 @@
     "notes": "Connectors: eToro says capabilities and availability vary by assistant and jurisdiction, and they are not available to clients in the US, Australia or Singapore; per its setup guides (checked 14 Dec 2026), Claude finds eToro in its built-in connector directory (no custom URL), and ChatGPT works only on desktop: Plugins > Add custom MCP server, with the URL https://agent.public-api.etoro.com (sign-in with eToro); eToro warns that opening and closing trades through ChatGPT may be unavailable for some users because of the AI provider's restrictions. Grok and Perplexity also list eToro in their connector directories. The setup page says the connector isn't available to clients in Australia and Singapore. Agent Portfolios is a beta with gradual rollout.",
     "notes_es": "Conectores: eToro indica que las funciones y la disponibilidad varían según el asistente y la jurisdicción, y no están disponibles para clientes de EE. UU., Australia ni Singapur; según sus guías (consultadas el 14 dic 2026), en Claude eToro ya aparece en el directorio de conectores (sin URL personalizada), y ChatGPT solo funciona en escritorio: Plugins > Añadir servidor MCP personalizado, con la URL https://agent.public-api.etoro.com (inicias sesión con eToro); eToro avisa de que abrir y cerrar operaciones desde ChatGPT puede no estar disponible para algunos usuarios por restricciones del proveedor de IA. Grok y Perplexity también tienen a eToro en su directorio de conectores. La página de configuración indica que el conector no está disponible para clientes de Australia ni Singapur. Agent Portfolios es una beta con despliegue gradual.",
     "affiliate_url": "",
-    "last_checked": "2026-12-14",
+    "last_checked": "2026-12-28",
     "aliases": [
       "e toro"
     ],
@@ -2121,7 +2604,7 @@
     "evidence_urls": [],
     "affiliate_url": "",
     "launch_date": "unknown",
-    "last_checked": "2026-12-14",
+    "last_checked": "2026-12-28",
     "aliases": [],
     "source_http_status": "200",
     "licence": {
@@ -2284,7 +2767,7 @@
     "notes_es": "Lanzada solo para los bancos digitales de BBVA en Italia y Alemania (en italiano y alemán). No disponible en España a la fecha de la fuente.",
     "evidence_urls": [],
     "affiliate_url": "",
-    "last_checked": "2026-12-14",
+    "last_checked": "2026-12-28",
     "aliases": [
       "bbva trader",
       "banco bilbao vizcaya"
@@ -2449,7 +2932,7 @@
     "notes": "Install it from ChatGPT's app directory (search CaixaBank). CaixaBank's press release does not list countries; Expansión reports it as the first Spanish bank to do this in its home market, open to anyone, client or not, and that the bank shares no user data. Separate from the AI agents inside CaixaBank's own web and app.",
     "notes_es": "Se instala desde el directorio de apps de ChatGPT (busca CaixaBank). La nota de prensa de CaixaBank no detalla países; según Expansión, es el primer banco español que lo hace en su mercado doméstico, cualquiera puede usarla, sea cliente o no, y el banco no comparte datos de los usuarios. Es distinta de los agentes de IA que CaixaBank tiene en su propia web y app.",
     "affiliate_url": "",
-    "last_checked": "2026-12-14",
+    "last_checked": "2026-12-28",
     "aliases": [
       "la caixa",
       "caixa",
@@ -2610,7 +3093,7 @@
     "notes_es": "«No encontrado» quiere decir que en la búsqueda del 16 oct 2026 no localizamos una integración oficial para IA. Lo revisamos cada semana.",
     "affiliate_url": "",
     "launch_date": "unknown",
-    "last_checked": "2026-12-14",
+    "last_checked": "2026-12-28",
     "aliases": [
       "santander",
       "banco santander"
@@ -2768,11 +3251,11 @@
     "notes_es": "«No encontrado» quiere decir que en la búsqueda del 16 oct 2026 no localizamos una integración oficial para IA. Lo revisamos cada semana.",
     "affiliate_url": "",
     "launch_date": "unknown",
-    "last_checked": "2026-12-14",
+    "last_checked": "2026-12-28",
     "aliases": [
       "sabadell"
     ],
-    "source_http_status": "200",
+    "source_http_status": "000",
     "licence": {
       "legal_entity": "Banco de Sabadell, S.A.",
       "regulator": "Banco de España / CNMV",
@@ -2925,7 +3408,7 @@
     "notes_es": "«No encontrado» quiere decir que en la búsqueda del 16 oct 2026 no localizamos una integración oficial para IA. Lo revisamos cada semana.",
     "affiliate_url": "",
     "launch_date": "unknown",
-    "last_checked": "2026-12-14",
+    "last_checked": "2026-12-28",
     "aliases": [
       "bankinter broker"
     ],
@@ -3082,7 +3565,7 @@
     "notes_es": "«No encontrado» quiere decir que en la búsqueda del 16 oct 2026 no localizamos una integración oficial para IA. Lo revisamos cada semana.",
     "affiliate_url": "",
     "launch_date": "unknown",
-    "last_checked": "2026-12-14",
+    "last_checked": "2026-12-28",
     "aliases": [
       "ing",
       "ing direct"
@@ -3240,7 +3723,7 @@
     "notes_es": "«No encontrado» quiere decir que en la búsqueda del 16 oct 2026 no localizamos una integración oficial para IA. Lo revisamos cada semana.",
     "affiliate_url": "",
     "launch_date": "unknown",
-    "last_checked": "2026-12-14",
+    "last_checked": "2026-12-28",
     "aliases": [
       "open bank"
     ],
@@ -3397,7 +3880,7 @@
     "notes_es": "«No encontrado» quiere decir que en la búsqueda del 16 oct 2026 no localizamos una integración oficial para IA. Lo revisamos cada semana.",
     "affiliate_url": "",
     "launch_date": "unknown",
-    "last_checked": "2026-12-14",
+    "last_checked": "2026-12-28",
     "aliases": [
       "renta 4",
       "r4"
@@ -3555,7 +4038,7 @@
     "notes_es": "AIR (AI by Revolut) empezó a llegar a los clientes del Reino Unido el 9 abr 2026, según el blog de Revolut: un chat dentro de la app que solo ve lo que ves tú y pide aprobación biométrica antes de las acciones sensibles. No es un conector para ChatGPT, Claude ni tu propio agente.",
     "affiliate_url": "",
     "launch_date": "unknown",
-    "last_checked": "2026-12-14",
+    "last_checked": "2026-12-28",
     "aliases": [
       "revolut bank"
     ],
@@ -3712,7 +4195,7 @@
     "notes_es": "El conector de terceros (Vinkius) no es un producto de N26.",
     "affiliate_url": "",
     "launch_date": "unknown",
-    "last_checked": "2026-12-14",
+    "last_checked": "2026-12-28",
     "aliases": [
       "number26"
     ],
@@ -3847,27 +4330,35 @@
     "type": "neobank",
     "hq": "UK",
     "integration": [
-      "none"
+      "mcp_hosted"
     ],
-    "official": false,
-    "assistants": [],
-    "capability": "none",
-    "limits": "No official MCP/agent product found; only third-party API wrappers.",
-    "limits_es": "No se encontró MCP ni integración oficial para IA; solo envoltorios de API de terceros.",
+    "official": true,
+    "assistants": [
+      "ChatGPT",
+      "Claude",
+      "Claude Code",
+      "Codex CLI"
+    ],
+    "capability": "read_only",
+    "limits": "Wise for AI, Wise's official hosted MCP (https://mcp.wise.com/mcp), read-only: balances, profiles, recipients, transfer history and delivery estimates, exchange rates, and quotes showing fees and delivery times. It cannot create or change recipients, create, fund or cancel transfers, or change the account. You sign in on a Wise-hosted page (OAuth, no API token) and choose which profiles and read permissions to share; a connection lasts up to 90 days and can be revoked from your AI client.",
+    "limits_es": "Wise para IA, el MCP oficial de Wise en la nube (https://mcp.wise.com/mcp), solo consulta: saldos, perfiles, destinatarios, historial de transferencias y plazos de entrega, tipos de cambio y cotizaciones con comisiones y plazos. No puede crear ni modificar destinatarios, crear, pagar o cancelar transferencias ni cambiar nada en la cuenta. Inicias sesión en una página de Wise (OAuth, sin token de API) y eliges qué perfiles y permisos de lectura compartes; la conexión dura hasta 90 días y puedes revocarla desde tu cliente de IA.",
     "availability": {
-      "spain": "no",
-      "eu": "no",
-      "us": "no",
+      "spain": "unknown",
+      "eu": "unknown",
+      "us": "unknown",
       "ar": "unknown",
       "mx": "unknown"
     },
-    "source_url": "https://wise.com/",
-    "notes": "Re-check weekly.",
-    "notes_es": "Revisar semanalmente.",
-    "evidence_urls": [],
+    "launch_date": "2026-12",
+    "source_url": "https://wise.com/feature/wise-for-ai-mcp",
+    "evidence_urls": [
+      "https://docs.wise.com/mcp/wise-mcp",
+      "https://wise.com/es/feature/wise-for-ai-mcp"
+    ],
+    "notes": "Wise's feature page says Wise for AI supports ChatGPT and Claude at launch; its MCP docs list ChatGPT, Codex CLI and Claude Code as supported clients. Wise publishes a Spanish-language page for the feature, but no country list. Wise is a payments/e-money account, not a broker.",
+    "notes_es": "La página de Wise dice que, en el lanzamiento, Wise para IA funciona con ChatGPT y Claude; su documentación del MCP menciona ChatGPT, Codex CLI y Claude Code. Wise tiene una página en español sobre la función, pero no publica lista de países. Wise es una cuenta de pagos y dinero electrónico, no un broker.",
     "affiliate_url": "",
-    "launch_date": "unknown",
-    "last_checked": "2026-12-14",
+    "last_checked": "2026-12-28",
     "aliases": [
       "transferwise"
     ],
@@ -3915,7 +4406,12 @@
       }
     },
     "hq_es": "Reino Unido",
-    "assistants_es": [],
+    "assistants_es": [
+      "ChatGPT",
+      "Claude",
+      "Claude Code",
+      "Codex CLI"
+    ],
     "assets": {
       "stocks": {
         "agent": "unknown",
@@ -3993,7 +4489,7 @@
       "source": null
     },
     "assets_checked": null,
-    "date_modified": "2026-10-16",
+    "date_modified": "2026-12-28",
     "license": "CC-BY-4.0"
   },
   {
@@ -4024,7 +4520,7 @@
     "notes_es": "Banco centrado en Reino Unido.",
     "affiliate_url": "",
     "launch_date": "unknown",
-    "last_checked": "2026-12-14",
+    "last_checked": "2026-12-28",
     "aliases": [],
     "source_http_status": "200",
     "licence": {
@@ -4186,7 +4682,7 @@
     "notes_es": "Agregador de terceros: la vía para dar a un agente acceso de lectura a bancos españoles sin producto propio. mybanx dice estar regulado por el Banco Nacional de Bélgica bajo PSD2 y guardar los datos en Europa. Precio y cobertura de España según la documentación de mybanx (consultada el 7 dic 2026).",
     "affiliate_url": "",
     "launch_date": "unknown",
-    "last_checked": "2026-12-14",
+    "last_checked": "2026-12-28",
     "aliases": [
       "mybanx",
       "my banx"
@@ -4356,7 +4852,7 @@
     "evidence_urls": [],
     "affiliate_url": "",
     "launch_date": "unknown",
-    "last_checked": "2026-12-14",
+    "last_checked": "2026-12-28",
     "aliases": [
       "bank bridge"
     ],
@@ -4526,7 +5022,7 @@
     "notes_es": "Exchange con sede en España. Usa permisos API mínimos; nunca actives el permiso de retirada.",
     "affiliate_url": "",
     "launch_date": "unknown",
-    "last_checked": "2026-12-14",
+    "last_checked": "2026-12-28",
     "aliases": [
       "bit 2 me",
       "bitcoinforme"
@@ -4729,7 +5225,7 @@
     "notes": "Endpoints https://mcp.public.bitpanda.com and https://mcp.fusion.bitpanda.com. Both are hosted by Bitpanda (nothing to install; key sent in the x-api-key header); setup guide for agents at bitpanda.com/skill.md. MiCAR-licensed European provider (per Fensory). The older self-hosted, read-only GitHub repo bitpanda-labs/bitpanda-mcp is archived (read-only on GitHub since Aug 2026) and marked no longer maintained; its README points to the hosted MCP and docs.bitpanda.com instead. Fusion API and MCP launched 16 Jul 2026 (Bitpanda blog).",
     "notes_es": "Endpoints https://mcp.public.bitpanda.com y https://mcp.fusion.bitpanda.com. Ambos los aloja Bitpanda (no hay que instalar nada; la clave se envía en la cabecera x-api-key); guía de configuración para agentes en bitpanda.com/skill.md. Proveedor europeo con licencia MiCAR (según Fensory). El antiguo repositorio local y de solo lectura bitpanda-labs/bitpanda-mcp está archivado en GitHub (desde ago 2026) y marcado como sin mantenimiento; su README remite al MCP en la nube y a docs.bitpanda.com. La API y el MCP de Fusion se lanzaron el 16 jul 2026 (blog de Bitpanda).",
     "affiliate_url": "",
-    "last_checked": "2026-12-14",
+    "last_checked": "2026-12-28",
     "aliases": [
       "fusion",
       "bitpanda fusion"
@@ -4916,7 +5412,7 @@
     "notes": "Source post is the UK version; Revolut X serves the UK and EEA (per The Block / Crypto Briefing). Claude connector listed as added July 2026.",
     "notes_es": "La fuente es la versión británica; Revolut X opera en Reino Unido y el EEE (según The Block). Conector de Claude añadido en julio de 2026.",
     "affiliate_url": "",
-    "last_checked": "2026-12-14",
+    "last_checked": "2026-12-28",
     "aliases": [
       "revolutx",
       "revolut crypto"
@@ -5115,7 +5611,7 @@
     "notes": "Agent OS; MCP endpoint https://agent.binance.com/mcp/agentic. Spot, margin/futures, convert. Binance does not serve US customers (per Fensory).",
     "notes_es": "Agent OS; URL del MCP: https://agent.binance.com/mcp/agentic. Spot, margen/futuros y convert. Binance no da servicio a clientes de EE. UU. (según Fensory).",
     "affiliate_url": "",
-    "last_checked": "2026-12-14",
+    "last_checked": "2026-12-28",
     "aliases": [
       "bnb"
     ],
@@ -5292,7 +5788,7 @@
     "notes": "Launch month per TechCrunch. Scope API keys to exclude withdrawals.",
     "notes_es": "Mes de lanzamiento según TechCrunch. Limita las claves API para excluir retiradas.",
     "affiliate_url": "",
-    "last_checked": "2026-12-14",
+    "last_checked": "2026-12-28",
     "aliases": [
       "payward",
       "kraken pro"
@@ -5499,10 +5995,10 @@
       "https://docs.cdp.coinbase.com/coinbase-for-agents/skill",
       "https://techcrunch.com/2026/08/20/binance-now-lets-ai-agents-trade-but-keeping-them-in-check-is-largely-up-to-users/"
     ],
-    "notes": "Coinbase for Agents; MCP https://agents.coinbase.com/mcp. Spot crypto, US derivatives and eligible US equities. Coinbase's agents page (Nov 2026) says agents can trade crypto, stocks and futures depending on region and account eligibility, approval before each trade is optional, and an agent can never send funds off Coinbase. No country list published (per Fensory). Launch month per TechCrunch. Since Dec 2026 the docs also describe a local MCP over stdio (the command coinbase mcp, with a CDP API key) for headless servers and terminal clients. Eligible non-US accounts enrolled in Global Derivatives can reach international perpetuals and Deribit dated futures; Deribit options are discovery and position reads only, with no order placement.",
-    "notes_es": "Coinbase for Agents; MCP https://agents.coinbase.com/mcp. Crypto spot, derivados de EE. UU. y acciones de EE. UU. elegibles. Según su página para agentes (nov 2026), el agente puede operar crypto, acciones y futuros según la región y la cuenta; pedir aprobación antes de cada orden es opcional y el agente nunca puede sacar fondos de Coinbase. Sin lista de países publicada (según Fensory). Desde dic 2026, la documentación explica también un MCP local por stdio (el comando coinbase mcp, con una clave API de CDP) para servidores sin interfaz gráfica y clientes de terminal. Las cuentas no estadounidenses elegibles con Global Derivatives pueden acceder a perpetuos internacionales y a futuros con vencimiento de Deribit; con las opciones de Deribit, el agente solo busca contratos y consulta posiciones, no lanza órdenes.",
+    "notes": "Coinbase for Agents; MCP https://agents.coinbase.com/mcp. Spot crypto, US derivatives and eligible US equities. Coinbase's agents page (Nov 2026) says agents can trade crypto, stocks and futures depending on region and account eligibility, approval before each trade is optional, and an agent can never send funds off Coinbase. No country list published (per Fensory). Launch month per TechCrunch. Since Dec 2026 the docs also describe a local MCP over stdio (the command coinbase mcp, with a CDP API key) for headless servers and terminal clients. Eligible non-US accounts enrolled in Global Derivatives can reach international perpetuals and Deribit dated futures; Deribit options are discovery and position reads only, with no order placement. Since late Dec 2026 the CLI can also sign in with your Coinbase account (Device OAuth) instead of a CDP API key; a Device OAuth session uses your default portfolio. The docs also describe prediction markets: eligible US accounts can find and trade Kalshi event contracts through the MCP, after completing futures onboarding.",
+    "notes_es": "Coinbase for Agents; MCP https://agents.coinbase.com/mcp. Crypto spot, derivados de EE. UU. y acciones de EE. UU. elegibles. Según su página para agentes (nov 2026), el agente puede operar crypto, acciones y futuros según la región y la cuenta; pedir aprobación antes de cada orden es opcional y el agente nunca puede sacar fondos de Coinbase. Sin lista de países publicada (según Fensory). Desde dic 2026, la documentación explica también un MCP local por stdio (el comando coinbase mcp, con una clave API de CDP) para servidores sin interfaz gráfica y clientes de terminal. Las cuentas no estadounidenses elegibles con Global Derivatives pueden acceder a perpetuos internacionales y a futuros con vencimiento de Deribit; con las opciones de Deribit, el agente solo busca contratos y consulta posiciones, no lanza órdenes. Desde finales de dic 2026, la CLI también permite iniciar sesión con tu cuenta de Coinbase (Device OAuth) en lugar de usar una clave API de CDP; esa sesión usa tu cartera por defecto. La documentación describe además los mercados de predicción: las cuentas de EE. UU. elegibles pueden buscar y operar contratos de eventos de Kalshi a través del MCP, tras completar el alta en futuros.",
     "affiliate_url": "",
-    "last_checked": "2026-12-14",
+    "last_checked": "2026-12-28",
     "aliases": [
       "coinbase advanced",
       "cb"
@@ -5647,7 +6143,7 @@
       "source": null
     },
     "assets_checked": "2026-12-14",
-    "date_modified": "2026-12-14",
+    "date_modified": "2026-12-28",
     "license": "CC-BY-4.0"
   },
   {
@@ -5686,7 +6182,7 @@
     "notes_es": "'No disponible en todas las jurisdicciones', según Crypto.com.",
     "affiliate_url": "",
     "launch_date": "unknown",
-    "last_checked": "2026-12-14",
+    "last_checked": "2026-12-28",
     "aliases": [
       "crypto.com",
       "cdc",
@@ -5859,7 +6355,7 @@
     "notes": "Launch date per search summary of OKX materials.",
     "notes_es": "Fecha de lanzamiento según materiales de OKX.",
     "affiliate_url": "",
-    "last_checked": "2026-12-14",
+    "last_checked": "2026-12-28",
     "aliases": [
       "okex"
     ],
@@ -6027,7 +6523,7 @@
     "evidence_urls": [],
     "affiliate_url": "",
     "launch_date": "unknown",
-    "last_checked": "2026-12-14",
+    "last_checked": "2026-12-28",
     "aliases": [
       "by bit"
     ],
@@ -6196,7 +6692,7 @@
     "notes": "The crypto exchange Gemini, not Google's Gemini model. Billed as first on a regulated US exchange.",
     "notes_es": "El exchange de crypto Gemini, no el modelo de Google.",
     "affiliate_url": "",
-    "last_checked": "2026-12-14",
+    "last_checked": "2026-12-28",
     "aliases": [
       "gemini"
     ],
@@ -6366,7 +6862,7 @@
     "notes": "Launch post mentions an Early Access Program with GA 'coming this summer'; status of general availability unclear.",
     "notes_es": "El anuncio menciona un programa de acceso anticipado; disponibilidad general no aclarada.",
     "affiliate_url": "",
-    "last_checked": "2026-12-14",
+    "last_checked": "2026-12-28",
     "aliases": [
       "consensys",
       "meta mask"
@@ -6548,7 +7044,7 @@
     "notes": "Platform, not a broker: availability depends on your cTrader broker. FX/CFDs are leveraged products. cTrader's help page (Dec 2026) lists Claude.ai through the remote MCP, and a read-only agent plugin (ChatGPT, Codex) that reads the account and creates links to the cTrader order form.",
     "notes_es": "Plataforma, no broker: la disponibilidad depende de tu broker cTrader. Forex/CFD son productos apalancados. La ayuda de cTrader (dic 2026) incluye Claude.ai con el MCP remoto y un plugin de solo lectura (ChatGPT, Codex) que consulta la cuenta y crea enlaces al formulario de órdenes de cTrader.",
     "affiliate_url": "",
-    "last_checked": "2026-12-14",
+    "last_checked": "2026-12-28",
     "aliases": [
       "spotware",
       "c trader"
@@ -6702,9 +7198,13 @@
     "official": true,
     "assistants": [
       "Claude",
+      "Claude Code",
       "ChatGPT",
       "Cursor",
+      "Codex",
       "Grok",
+      "Grok Bot",
+      "Muse",
       "Any MCP client"
     ],
     "capability": "place_orders",
@@ -6722,11 +7222,11 @@
       "https://www.stockbrokers.com/guides/ai-agent-brokers",
       "https://fensory.com/best/agentic-trading-platforms-non-us"
     ],
-    "notes": "MCP https://agent.robinhood.com/mcp/trading. US only; crypto restricted by state. Separate Banking MCP issues virtual card numbers (per StockBrokers).",
-    "notes_es": "MCP https://agent.robinhood.com/mcp/trading. Solo EE. UU.; crypto restringida por estado.",
+    "notes": "MCP https://agent.robinhood.com/mcp/trading. US only; crypto restricted by state. Separate Banking MCP issues virtual card numbers (per StockBrokers). Since late Dec 2026 Robinhood's support page lists ready-made connectors for Grok Bot / Grok, Muse and ChatGPT; Claude, Claude Code, Codex, Cursor and others connect with the MCP link.",
+    "notes_es": "MCP https://agent.robinhood.com/mcp/trading. Solo EE. UU.; crypto restringida por estado. Desde finales de dic 2026, la página de ayuda de Robinhood incluye conectores ya preparados para Grok Bot / Grok, Muse y ChatGPT; Claude, Claude Code, Codex, Cursor y otros se conectan con el enlace del MCP.",
     "affiliate_url": "",
     "launch_date": "unknown",
-    "last_checked": "2026-12-14",
+    "last_checked": "2026-12-28",
     "aliases": [
       "hood"
     ],
@@ -6776,9 +7276,13 @@
     "hq_es": "EE. UU.",
     "assistants_es": [
       "Claude",
+      "Claude Code",
       "ChatGPT",
       "Cursor",
+      "Codex",
       "Grok",
+      "Grok Bot",
+      "Muse",
       "Cualquier cliente MCP"
     ],
     "assets": {
@@ -6886,7 +7390,7 @@
       "note_es": "Órdenes a mercado por importe en dólares."
     },
     "assets_checked": "2026-10-20",
-    "date_modified": "2026-11-16",
+    "date_modified": "2026-12-28",
     "license": "CC-BY-4.0"
   },
   {
@@ -6929,7 +7433,7 @@
     "notes": "Native ChatGPT/Claude/Grok connectors since August 2026 (StockBrokers). Consumer agentic product launched to US clients; self-hosted server documents other regions incl. UK (Fensory). Webull Canada opened the same MCP connection (ChatGPT, Claude, Perplexity, Grok) to Canadian clients from 27 Oct 2026; orders are previewed first and trading covers US stocks only (webull.ca/agentic).",
     "notes_es": "Conectores nativos desde agosto de 2026. Producto para clientes de EE. UU. Desde el 27 oct 2026 Webull Canadá ofrece la misma conexión MCP (ChatGPT, Claude, Perplexity, Grok) a sus clientes canadienses; las órdenes se previsualizan y solo se operan acciones de EE. UU. (webull.ca/agentic).",
     "affiliate_url": "",
-    "last_checked": "2026-12-14",
+    "last_checked": "2026-12-28",
     "aliases": [],
     "source_http_status": "200",
     "licence": {
@@ -7103,7 +7607,7 @@
     "notes_es": "Moomoo API Skills se lanzó en Australia/NZ en abril de 2026 (según Fensory).",
     "affiliate_url": "",
     "launch_date": "unknown",
-    "last_checked": "2026-12-14",
+    "last_checked": "2026-12-28",
     "aliases": [
       "futu"
     ],
@@ -7283,7 +7787,7 @@
     "notes_es": "Solo mercados de EE. UU.; requiere SSN y dirección en EE. UU. Su documentación incluye también mercados de predicción a través del MCP: consultar eventos, calcular el coste con comisiones y comprar contratos de evento SÍ/NO (órdenes limitadas del día) si la cuenta los tiene activados.",
     "affiliate_url": "",
     "launch_date": "unknown",
-    "last_checked": "2026-12-14",
+    "last_checked": "2026-12-28",
     "aliases": [
       "public.com"
     ],
@@ -7471,7 +7975,7 @@
     "notes": "First MCP server at a US broker, January 2026 (StockBrokers).",
     "notes_es": "Primer servidor MCP de un broker de EE. UU., enero de 2026.",
     "affiliate_url": "",
-    "last_checked": "2026-12-14",
+    "last_checked": "2026-12-28",
     "aliases": [
       "trade station"
     ],
@@ -7637,7 +8141,7 @@
     "notes": "Launched September 2026 (StockBrokers).",
     "notes_es": "Lanzado en septiembre de 2026.",
     "affiliate_url": "",
-    "last_checked": "2026-12-14",
+    "last_checked": "2026-12-28",
     "aliases": [
       "tastyworks",
       "tasty"
@@ -7810,7 +8314,7 @@
     "notes_es": "Los no residentes en EE. UU. deben contactar con soporte (según Fensory). Alpaca Europe A.V. está registrada en la CNMV, pero su plataforma europea es B2B: atiende a clientes finales a través de socios autorizados (neobancos, apps de inversión) mediante su Broker API, no directamente. El servidor MCP está documentado para la Trading API de EE. UU.",
     "affiliate_url": "",
     "launch_date": "unknown",
-    "last_checked": "2026-12-14",
+    "last_checked": "2026-12-28",
     "aliases": [
       "alpaca markets"
     ],
@@ -7996,7 +8500,7 @@
     "notes": "Pilot only: Schwab says it will widen client access and add other AI platforms over the coming months. Separately, the official Trader API (OAuth) is used by unendorsed community MCP servers (per StockBrokers.com).",
     "notes_es": "Solo en piloto: Schwab dice que ampliará el acceso a más clientes y añadirá otras plataformas de IA en los próximos meses. Aparte, servidores MCP de la comunidad no avalados usan su API oficial para traders (OAuth), según StockBrokers.com.",
     "affiliate_url": "",
-    "last_checked": "2026-12-14",
+    "last_checked": "2026-12-28",
     "aliases": [
       "schwab",
       "thinkorswim",
@@ -8155,7 +8659,7 @@
     "evidence_urls": [],
     "affiliate_url": "",
     "launch_date": "unknown",
-    "last_checked": "2026-12-14",
+    "last_checked": "2026-12-28",
     "aliases": [
       "e*trade",
       "e-trade",
@@ -8312,7 +8816,7 @@
     "evidence_urls": [],
     "affiliate_url": "",
     "launch_date": "unknown",
-    "last_checked": "2026-12-14",
+    "last_checked": "2026-12-28",
     "aliases": [
       "fidelity"
     ],
@@ -8467,7 +8971,7 @@
     "evidence_urls": [],
     "affiliate_url": "",
     "launch_date": "unknown",
-    "last_checked": "2026-12-14",
+    "last_checked": "2026-12-28",
     "aliases": [
       "ally"
     ],
@@ -8622,7 +9126,7 @@
     "evidence_urls": [],
     "affiliate_url": "",
     "launch_date": "unknown",
-    "last_checked": "2026-12-14",
+    "last_checked": "2026-12-28",
     "aliases": [
       "merrill",
       "bank of america"
@@ -8778,7 +9282,7 @@
     "evidence_urls": [],
     "affiliate_url": "",
     "launch_date": "unknown",
-    "last_checked": "2026-12-14",
+    "last_checked": "2026-12-28",
     "aliases": [],
     "source_http_status": "200",
     "licence": {
@@ -8931,7 +9435,7 @@
     "evidence_urls": [],
     "affiliate_url": "",
     "launch_date": "unknown",
-    "last_checked": "2026-12-14",
+    "last_checked": "2026-12-28",
     "aliases": [
       "sofi"
     ],
@@ -9093,7 +9597,7 @@
     "notes": "Swedish investment platform backed by DNB Carnegie; the MCP feature is offered to its customers in Sweden. We found no documentation that Montrose accepts residents of Spain. Activate in Montrose's MCP settings and paste the personal MCP link into your AI tool's custom connector.",
     "notes_es": "Plataforma de inversión sueca respaldada por DNB Carnegie; la función MCP es para sus clientes en Suecia. No hemos encontrado documentación de que Montrose admita residentes en España. Se activa en los ajustes MCP de Montrose y se pega el enlace personal en el conector personalizado del asistente.",
     "affiliate_url": "",
-    "last_checked": "2026-12-14",
+    "last_checked": "2026-12-28",
     "aliases": [],
     "source_http_status": "200",
     "licence": {
@@ -9263,7 +9767,7 @@
     "notes_es": "Tradier Brokerage (broker de EE. UU.) admite residentes en España y en la mayoría de países de la UE; Bulgaria, Croacia, Chipre, Letonia y Malta están bloqueados. La página MCP no publica su propia lista de países. Algunos clientes web llevan la clave API en la URL del servidor: trátala como un secreto.",
     "affiliate_url": "",
     "launch_date": "unknown",
-    "last_checked": "2026-12-14",
+    "last_checked": "2026-12-28",
     "aliases": [],
     "source_http_status": "200",
     "licence": {
@@ -9461,7 +9965,7 @@
     "notes": "Futures broker. MCP announced 9 Sep 2026 (Innovation Lab). In the EU, NinjaTrader operates via Payward Europe Digital Solutions (CY), launched first in the Netherlands and Germany (Jan 2026) with plans to expand; whether the MCP covers EU accounts is not published. Futures are leveraged, high-risk products.",
     "notes_es": "Broker de futuros. MCP anunciado el 9 sept 2026 (Innovation Lab). En la UE opera a través de Payward Europe Digital Solutions (CY), primero en Países Bajos y Alemania (ene 2026) con planes de ampliarse; no publica si el MCP cubre cuentas de la UE. Los futuros son productos apalancados de alto riesgo.",
     "affiliate_url": "",
-    "last_checked": "2026-12-14",
+    "last_checked": "2026-12-28",
     "aliases": [
       "ninja trader"
     ],
@@ -9632,7 +10136,7 @@
     "notes": "CFD provider: listed for information only, not promoted. Launch date per Capital.com's UAE press release (8 Jun 2026). The MCP pages we found are on Capital.com's international, UK and UAE sites; we found no EU-site page for the MCP, so whether it covers Spanish accounts is not published. Capital.com serves Spain cross-border through Capital Com SV Investments Ltd (CySEC). Its Spain page (capital.com/espana, checked 23 Nov 2026) says CFDs are not available to new clients residing in Spain; it offers them stocks and ETFs instead. The MCP covers CFDs.",
     "notes_es": "Proveedor de CFD: aparece solo a título informativo, no se promociona. Fecha de lanzamiento según la nota de prensa de Capital.com en EAU (8 jun 2026). Las páginas del MCP que encontramos están en las webs internacional, británica y de EAU de Capital.com; no hallamos página del MCP en su web para la UE, así que no consta si cubre cuentas españolas. Capital.com opera en España en libre prestación a través de Capital Com SV Investments Ltd (CySEC). Su página para España (capital.com/espana, revisada el 23 nov 2026) indica que los CFD no están disponibles para nuevos clientes residentes en España, a los que ofrece acciones y ETF. El MCP cubre CFD.",
     "affiliate_url": "",
-    "last_checked": "2026-12-14",
+    "last_checked": "2026-12-28",
     "aliases": [
       "capital.com",
       "capital com",
@@ -9833,7 +10337,7 @@
     "notes_es": "LCX indica que LCX.com es su plataforma global y que sus servicios no se ofrecen a personas en EE. UU., la UE ni el EEE (pie de su web, revisado el 23 nov 2026). Hasta noviembre de 2026 LCX decía también que su solicitud MiCA estaba en revisión por la FMA de Liechtenstein; esa frase ya no aparece en sus páginas de trading con IA y de regulación. LCX AG no figura en el registro MiCA de ESMA.",
     "affiliate_url": "",
     "launch_date": "unknown",
-    "last_checked": "2026-12-14",
+    "last_checked": "2026-12-28",
     "aliases": [
       "lcx exchange",
       "liberty dex"
@@ -10013,7 +10517,7 @@
     "notes_es": "Broker canadiense. URL del MCP: https://mcp.questrade.com/v1/brokerage/mcp. Push Approval requiere la app de Questrade 2.0.0 o posterior. No hemos encontrado información oficial sobre cuentas para residentes en España.",
     "affiliate_url": "",
     "launch_date": "unknown",
-    "last_checked": "2026-12-14",
+    "last_checked": "2026-12-28",
     "aliases": [],
     "source_http_status": "403",
     "licence": {
@@ -10197,7 +10701,7 @@
     "notes": "Corrected 20 Oct 2026: we had described every operation as needing your confirmation; IOL's technical documentation also offers an 'Automático' mode. IOL's own texts are not consistent: the documentation's tool table and the connector's privacy policy (section 9.5) say no order is placed without your explicit confirmation, while the mode description says 'Automático' executes after validation; we report both. Some operations also require you to accept a sworn statement (DDJJ). Available to all IOL clients from launch (El Cronista). Argentine broker (InvertirOnline S.A.U., ALyC no. 273 registered with the CNV of Argentina). MCP URL https://mcp.invertironline.com. Reported as the first Argentine broker with an MCP; launch date per the Argentine press (late August 2026). IOL has a non-resident section, but we found no statement covering residents of Spain.",
     "notes_es": "Corregido el 20 oct 2026: habíamos indicado que toda operación requería tu confirmación; la documentación técnica de IOL también ofrece un modo 'Automático'. Los textos de IOL no son coherentes entre sí: la tabla de herramientas de la documentación y la política de privacidad del conector (apartado 9.5) dicen que ninguna orden se cursa sin tu confirmación explícita, mientras que la descripción del modo 'Automático' indica que ejecuta tras validar; recogemos ambas. Algunas operaciones requieren además aceptar una declaración jurada (DDJJ). Disponible para todos los clientes de IOL desde el lanzamiento (El Cronista). Broker argentino (InvertirOnline S.A.U., ALyC n.º 273 registrado en la CNV de Argentina). URL del MCP: https://mcp.invertironline.com. Primer broker argentino con MCP según la prensa; fecha de lanzamiento según la prensa argentina (finales de agosto de 2026). IOL tiene una sección para no residentes, pero no hemos encontrado información que cubra a residentes en España.",
     "affiliate_url": "",
-    "last_checked": "2026-12-14",
+    "last_checked": "2026-12-28",
     "aliases": [
       "invertironline",
       "invertir online",
@@ -10382,7 +10886,7 @@
     "notes_es": "Bitget EU ha solicitado la autorización MiCA en Austria (FMA); a 19 oct 2026 ninguna entidad de Bitget figura en el registro MiCA de ESMA. Los productos apalancados son de alto riesgo.",
     "affiliate_url": "",
     "launch_date": "unknown",
-    "last_checked": "2026-12-14",
+    "last_checked": "2026-12-28",
     "aliases": [
       "bitget agent hub"
     ],
@@ -10560,7 +11064,7 @@
     "notes_es": "Documentación actualizada el 27 abr 2026. La entidad de Gate en la UE (Gate Technology Limited, MFSA) es un PSCA MiCA con pasaporte a España, pero Gate no publica si las herramientas para agentes funcionan con cuentas de esa entidad. Los productos apalancados son de alto riesgo.",
     "affiliate_url": "",
     "launch_date": "unknown",
-    "last_checked": "2026-12-14",
+    "last_checked": "2026-12-28",
     "aliases": [
       "gate.io",
       "gate.com",
@@ -10736,7 +11240,7 @@
     "notes_es": "El repositorio oficial anterior del MCP de Composer (invest-composer/composer-trade-mcp) ya no carga (comprobado el 19 oct 2026); no hemos podido confirmar en una página oficial si se retiró ni cuándo. Composer se unió a SoFi el 23 jun 2026. Composer indica que la operativa real no está disponible fuera de EE. UU. La capacidad refleja la API para desarrolladores, no un acceso para agentes pensado para clientes.",
     "affiliate_url": "",
     "launch_date": "unknown",
-    "last_checked": "2026-12-14",
+    "last_checked": "2026-12-28",
     "aliases": [
       "composer trade",
       "composer by sofi"
@@ -10900,7 +11404,7 @@
     "notes_es": "Software de wallet, no es un broker ni un exchange. Los perpetuos son productos apalancados de alto riesgo.",
     "affiliate_url": "",
     "launch_date": "unknown",
-    "last_checked": "2026-12-14",
+    "last_checked": "2026-12-28",
     "aliases": [
       "phantom wallet"
     ],
@@ -11073,7 +11577,7 @@
     "notes_es": "Software de trading para un exchange descentralizado de perpetuos, no es un broker. Los productos apalancados son de alto riesgo.",
     "affiliate_url": "",
     "launch_date": "unknown",
-    "last_checked": "2026-12-14",
+    "last_checked": "2026-12-28",
     "aliases": [
       "senpi ai"
     ],
@@ -11245,7 +11749,7 @@
     "notes": "Ripio operates in Argentina, Mexico, Colombia, Uruguay, Brazil and Spain through different local entities (Ripio's institutional page); the MCP's own country list is not published. Launch date is the date of Ripio's blog post. Crypto-assets are high risk.",
     "notes_es": "Ripio opera en Argentina, México, Colombia, Uruguay, Brasil y España mediante distintas entidades locales (página institucional de Ripio); no publica la lista de países del MCP. La fecha es la de la publicación del blog de Ripio. Los criptoactivos son de alto riesgo.",
     "affiliate_url": "",
-    "last_checked": "2026-12-14",
+    "last_checked": "2026-12-28",
     "aliases": [
       "ripio trade",
       "ripio mcp"
@@ -11412,7 +11916,7 @@
     "notes_es": "La capacidad refleja la API para desarrolladores, no un acceso para agentes pensado para clientes. La web de Bitso incluye un aviso de que la plataforma no está autorizada para prestar servicios de criptoactivos en España. El trading con margen es apalancado y de alto riesgo.",
     "affiliate_url": "",
     "launch_date": "unknown",
-    "last_checked": "2026-12-14",
+    "last_checked": "2026-12-28",
     "aliases": [
       "bitso alpha",
       "bitso api"
@@ -11581,7 +12085,7 @@
     "notes_es": "Negocio mexicano de Webull, distinto de la ficha de Webull EE. UU./UE. La página de OpenAPI de Webull México menciona MCP, Skills y CLI, y su página legal incluye un aviso de riesgos de herramientas de IA ('AI Tools Risk Disclosure'). Según Wall Street en Español (septiembre de 2026), el Cloud MCP todavía no está disponible en América Latina. Requiere acceso a OpenAPI; la instalación es técnica.",
     "affiliate_url": "",
     "launch_date": "unknown",
-    "last_checked": "2026-12-14",
+    "last_checked": "2026-12-28",
     "aliases": [
       "webull mx",
       "webull mexico",
@@ -11760,7 +12264,7 @@
     "notes_es": "App de inversión chilena. Zesty SpA figura en el Registro de Prestadores de Servicios Financieros de la CMF (enrutamiento de órdenes, Ley Fintech de Chile); las acciones chilenas se custodian vía Vector Capital Corredores de Bolsa SpA (CMF) y las de EE. UU. vía Alpaca Securities LLC (SEC/FINRA, SIPC), según Zesty. Probado por Zesty con Claude, ChatGPT (se añade desde Complementos; ya no hace falta el modo desarrollador), Cursor y Grok. Fuera del piloto Argentina/México; se incluye como contexto regional.",
     "affiliate_url": "",
     "launch_date": "unknown",
-    "last_checked": "2026-12-14",
+    "last_checked": "2026-12-28",
     "aliases": [
       "zesty finance",
       "zestyfinance"

@@ -117,7 +117,7 @@
     "title_en": "Interactive Brokers opens its AI integration to any MCP tool (drafts only).",
     "title_es": "Interactive Brokers abre su integración a cualquier herramienta MCP (solo borradores).",
     "source_url": "https://www.interactivebrokers.com/en/general/about/mediaRelations/7-28-26.php",
-    "source_http_status": "403"
+    "source_http_status": "200"
   },
   {
     "date": "2026-08",
@@ -357,7 +357,7 @@
     "title_en": "eToro's setup guide: ChatGPT now connects only on desktop, as a custom MCP server (https://agent.public-api.etoro.com) added under Plugins; Claude connects from its built-in connectors directory.",
     "title_es": "Según la guía de eToro, ChatGPT ya solo se conecta en escritorio, como servidor MCP personalizado (https://agent.public-api.etoro.com) añadido en Plugins; Claude se conecta desde su directorio de conectores.",
     "source_url": "https://mcp.etoro.app/chatgpt",
-    "source_http_status": "200"
+    "source_http_status": "403"
   },
   {
     "date": "2026-11-02",
@@ -437,7 +437,7 @@
     "title_en": "Interactive Brokers now lists IB Ireland, the entity that serves Spain, among those where Autonomous Trading is planned (with IB LLC, Australia and Singapore) and says it is not available to IB (U.K.) clients. It is not live in Spain yet: the agent still only drafts instructions there.",
     "title_es": "Interactive Brokers incluye ahora a IB Ireland, la entidad que atiende a los clientes de España, entre las que tendrán Autonomous Trading (junto a IB LLC, Australia y Singapur) y lo descarta para los clientes de IB (U.K.). En España aún no está activo: el agente sigue limitado a preparar instrucciones.",
     "source_url": "https://www.interactivebrokers.com/en/trading/ai-integrations.php",
-    "source_http_status": "200"
+    "source_http_status": "403"
   },
   {
     "date": "2026-11-16",
@@ -445,7 +445,7 @@
     "title_en": "eToro adds an official Perplexity connector: Perplexity joins Claude, ChatGPT, Grok and Grok Bot as an assistant you can connect to your eToro account.",
     "title_es": "eToro añade un conector oficial para Perplexity, que se suma a Claude, ChatGPT, Grok y Grok Bot entre los asistentes que puedes conectar a tu cuenta.",
     "source_url": "https://builders.etoro.com/",
-    "source_http_status": "200"
+    "source_http_status": "522"
   },
   {
     "date": "2026-11-23",
@@ -488,6 +488,14 @@
     "source_http_status": "200"
   },
   {
+    "date": "2026-12",
+    "provider_id": "wise",
+    "title_en": "Wise launches Wise for AI, an official read-only MCP: ChatGPT and Claude can check balances, transfers, recipients and exchange rates, and get quotes, but cannot move money or change the account.",
+    "title_es": "Wise lanza Wise para IA, un MCP oficial de solo consulta: ChatGPT y Claude pueden ver saldos, transferencias, destinatarios y tipos de cambio, y pedir cotizaciones, pero no pueden mover dinero ni cambiar nada en la cuenta.",
+    "source_url": "https://wise.com/feature/wise-for-ai-mcp",
+    "source_http_status": "200"
+  },
+  {
     "date": "2026-12-02",
     "provider_id": "ctrader",
     "title_en": "cTrader's official MCP plugin enters the ChatGPT directory: it reads the account and helps prepare trade instructions that you turn into an order in cTrader yourself. cTrader is a platform for FX and CFDs, which are leveraged products.",
@@ -501,7 +509,7 @@
     "title_en": "eToro changes how Claude and ChatGPT connect: both now use a custom connector with the URL https://mcp.public-api.etoro.com (ChatGPT on desktop only, with Developer mode on). Grok and Perplexity still list eToro in their connector directories.",
     "title_es": "eToro cambia la forma de conectar Claude y ChatGPT: los dos usan ahora un conector personalizado con la URL https://mcp.public-api.etoro.com (ChatGPT, solo en escritorio y con el modo desarrollador activado). Grok y Perplexity siguen teniendo a eToro en su directorio de conectores.",
     "source_url": "https://mcp.etoro.app/",
-    "source_http_status": "200"
+    "source_http_status": "403"
   },
   {
     "date": "2026-12-07",
@@ -517,7 +525,7 @@
     "title_en": "IBKR adds a second way to qualify for Autonomous Trading: a 12-question knowledge check, as an alternative to 10 approved trades over two weeks. Only individual non-margin accounts are eligible, and IB Ireland, which serves Spain, is still listed as planned.",
     "title_es": "IBKR añade otra forma de acceder a Autonomous Trading: un test de conocimientos de 12 preguntas, como alternativa a 10 operaciones aprobadas en dos semanas. Solo valen las cuentas individuales sin margen, e IB Ireland, la entidad que atiende a España, sigue como «prevista».",
     "source_url": "https://www.interactivebrokers.com/en/trading/ai-integrations.php",
-    "source_http_status": "200"
+    "source_http_status": "403"
   },
   {
     "date": "2026-12-07",
@@ -541,7 +549,7 @@
     "title_en": "eToro changes its setup again: in Claude it now appears in the built-in connector directory (no custom URL), and in ChatGPT (desktop only) you add it under Plugins as a custom MCP server with the new address https://agent.public-api.etoro.com. eToro warns that opening and closing trades through ChatGPT may be unavailable for some users.",
     "title_es": "eToro vuelve a cambiar la configuración: en Claude ya aparece en el directorio de conectores (sin URL personalizada) y en ChatGPT (solo en escritorio) se añade en Plugins como servidor MCP personalizado con la nueva dirección https://agent.public-api.etoro.com. eToro avisa de que abrir y cerrar operaciones desde ChatGPT puede no estar disponible para algunos usuarios.",
     "source_url": "https://mcp.etoro.app/chatgpt",
-    "source_http_status": "200"
+    "source_http_status": "403"
   },
   {
     "date": "2026-12-14",
@@ -589,6 +597,70 @@
     "title_en": "Relabelled: we now count Scalable Capital as draft-only. Per its help centre, an AI agent can only prepare buy or sell orders, and every order submitted via Scalable MCP must be confirmed by you in the Scalable app with 2FA; an AI agent cannot place an order without your explicit confirmation.",
     "title_es": "Cambio de etiqueta: ahora contamos Scalable Capital como entidad donde el agente solo prepara órdenes. Según su centro de ayuda, la IA solo puede preparar órdenes de compra o venta, y cada orden enviada a través del MCP de Scalable tienes que confirmarla tú en la app de Scalable con 2FA; un agente de IA no puede lanzar una orden sin tu confirmación expresa.",
     "source_url": "https://help.scalable.capital/en/agentic-investing-aac939f8/how-are-orders-approved-and-protected-when-using-scalabl-d16595b5",
+    "source_http_status": "200"
+  },
+  {
+    "date": "2026-12-21",
+    "provider_id": "nordnet",
+    "title_en": "Nordnet starts an invite-only beta of Nordnet MCP for Nordic customers: Claude, ChatGPT and other AI tools can read the account and, if you opt in, place stock orders, either with your approval for each order or autonomously. Broader launch planned for early 2027; not available in Spain.",
+    "title_es": "Nordnet abre una beta solo por invitación de Nordnet MCP para clientes nórdicos: Claude, ChatGPT y otras herramientas de IA pueden consultar la cuenta y, si lo activas, enviar órdenes de acciones, aprobando cada una o dejando que el agente opere solo. El lanzamiento general está previsto para principios de 2027; no está disponible en España.",
+    "source_url": "https://nordnetab.com/press_release/nordnet-first-in-the-nordics-to-enable-autonomous-stock-trading-via-ai-starts-beta-test-with-customers/",
+    "source_http_status": "200"
+  },
+  {
+    "date": "2026-12-21",
+    "provider_id": "metrotrade",
+    "title_en": "US futures broker MetroTrade launches a read-only MCP: Claude and ChatGPT can see balances, trade history, positions and working orders on demo and live accounts, but can't trade.",
+    "title_es": "El bróker de futuros estadounidense MetroTrade lanza un MCP de solo lectura: Claude y ChatGPT pueden ver saldos, historial, posiciones y órdenes en curso de cuentas demo y reales, pero no pueden operar.",
+    "source_url": "https://www.metrotrade.com/platform/mcp/",
+    "source_http_status": "200"
+  },
+  {
+    "date": "2026-12-21",
+    "provider_id": "axi",
+    "title_en": "Added Axi: its MT5 MCP (alpha) lets Claude open, modify and close CFD positions, with your approval in the chat for every trade action.",
+    "title_es": "Añadimos Axi: su MCP para MT5 (en fase alfa) permite a Claude abrir, modificar y cerrar posiciones en CFD, con tu aprobación en el chat para cada operación.",
+    "source_url": "https://mcp.axi.com/",
+    "source_http_status": "200"
+  },
+  {
+    "date": "2026-12-21",
+    "provider_id": "coinbase",
+    "title_en": "Coinbase for Agents adds an automatic stop: you set a maximum drop (for example 20 %), and if a portfolio an agent trades falls that much from its high, Coinbase pauses the agent until you resume it. Cancelling orders is never blocked. Options remain discovery and read-only.",
+    "title_es": "Coinbase for Agents añade una parada automática: fijas una caída máxima (por ejemplo, del 20 %) y, si una cartera con la que opera un agente cae eso desde su máximo, Coinbase detiene al agente hasta que lo reactives. Cancelar órdenes nunca se bloquea. Las opciones siguen siendo solo de consulta.",
+    "source_url": "https://docs.cdp.coinbase.com/coinbase-for-agents/overview",
+    "source_http_status": "200"
+  },
+  {
+    "date": "2026-12-21",
+    "provider_id": "kraken",
+    "title_en": "Kraken's MCP now serves 155 CLI commands as tools and documents setup for Grok Bot and Codex; account tools add fees and export reports.",
+    "title_es": "El MCP de Kraken ya ofrece 155 comandos de la CLI como herramientas y explica cómo configurarlo en Grok Bot y Codex; las herramientas de cuenta suman comisiones e informes de exportación.",
+    "source_url": "https://docs.kraken.com/home/mcp",
+    "source_http_status": "200"
+  },
+  {
+    "date": "2026-12-28",
+    "provider_id": "coinbase",
+    "title_en": "Coinbase's CLI can now sign in with your Coinbase account (Device OAuth) instead of a CDP API key; that session uses your default portfolio. Coinbase's docs also describe prediction markets: eligible US accounts can find and trade Kalshi event contracts through the MCP.",
+    "title_es": "La CLI de Coinbase ya permite iniciar sesión con tu cuenta de Coinbase (Device OAuth) en lugar de usar una clave API de CDP; esa sesión usa tu cartera por defecto. La documentación de Coinbase describe además los mercados de predicción: las cuentas de EE. UU. elegibles pueden buscar y operar contratos de eventos de Kalshi a través del MCP.",
+    "source_url": "https://docs.cdp.coinbase.com/coinbase-for-agents/overview",
+    "source_http_status": "200"
+  },
+  {
+    "date": "2026-12-28",
+    "provider_id": "scalable-capital",
+    "title_en": "Scalable Capital's Agentic Investing page now points ChatGPT and Claude users to its official plugin/connector (one click) or the MCP address; the earlier Gemini and Codex setup steps are gone. Every order still needs your confirmation in the Scalable app with 2FA, so it stays draft-only.",
+    "title_es": "La página de Agentic Investing de Scalable Capital indica ahora a quien usa ChatGPT o Claude que añada su plugin o conector oficial (con un clic) o la dirección del MCP; los pasos para Gemini y Codex que aparecían antes ya no están. Cada orden sigue necesitando tu confirmación en la app de Scalable con 2FA, así que se mantiene como «solo prepara órdenes».",
+    "source_url": "https://de.scalable.capital/en/agentic-investing",
+    "source_http_status": "200"
+  },
+  {
+    "date": "2026-12-28",
+    "provider_id": "robinhood",
+    "title_en": "Robinhood's support page adds ready-made connectors for Grok Bot / Grok, Muse and ChatGPT to its Trading MCP; other platforms connect with the MCP link. US only.",
+    "title_es": "La página de ayuda de Robinhood añade conectores ya preparados para Grok Bot / Grok, Muse y ChatGPT en su MCP de trading; el resto de plataformas se conecta con el enlace del MCP. Solo EE. UU.",
+    "source_url": "https://robinhood.com/us/en/support/articles/onboarding-an-external-agent/",
     "source_http_status": "200"
   }
 ]

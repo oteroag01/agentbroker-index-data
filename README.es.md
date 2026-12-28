@@ -10,12 +10,12 @@ Servidor MCP de solo lectura (buscar, comparar y consultar entidades): alojado e
 
 | | |
 |---|---|
-| Proveedores | 69 (46 con producto oficial para agentes de IA) |
+| Proveedores | 72 (50 con producto oficial para agentes de IA) |
 | Autorizados en España | 39 (comprobado en los registros de la CNMV, el Banco de España y ESMA) |
 | Registro MiCA provisional de ESMA | 423 CASP autorizados (revisado 2026-12-14) |
 | Argentina / México (piloto) | 4 proveedores con datos de Argentina y 4 con datos de México (Interactive Brokers, IOL invertironline, Ripio, Bitso, Webull México) |
-| Tipos de activo (nuevo) | 43 de 46 entidades oficiales con al menos un activo con fuente; 438 de 644 casillas siguen sin confirmar |
-| Versión de los datos | 2026-12-14 (última revisión 2026-12-14) |
+| Tipos de activo (nuevo) | 43 de 50 entidades oficiales con al menos un activo con fuente; 494 de 700 casillas siguen sin confirmar |
+| Versión de los datos | 2026-12-28 (última revisión 2026-12-28) |
 
 ## Archivos
 - `data/providers.json`: registros completos.
@@ -58,5 +58,5 @@ Servidor MCP de solo lectura (buscar, comparar y consultar entidades): alojado e
 Datos con licencia [CC BY 4.0](LICENSE): cita "AgentBroker Index (agentbrokerindex.com)", enlaza la licencia e indica si hiciste cambios.
 
 ```
-AgentBroker Index (2026). Datos abiertos de AgentBroker Index: acceso de agentes de IA a brokers, bancos y exchanges de crypto (versión 2026-12-14). https://agentbrokerindex.com/es/ . Licencia CC BY 4.0.
+AgentBroker Index (2026). Datos abiertos de AgentBroker Index: acceso de agentes de IA a brokers, bancos y exchanges de crypto (versión 2026-12-28). https://agentbrokerindex.com/es/ . Licencia CC BY 4.0.
 ```
